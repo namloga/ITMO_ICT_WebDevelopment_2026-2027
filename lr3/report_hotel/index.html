@@ -1,0 +1,4850 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../report_3_2/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Администратор гостиницы - Веб-программирование. Нгуен Динь Нам. K3340</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no-3" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Нгуен Динь Нам. K3340" class="md-header__button md-logo" aria-label="Веб-программирование. Нгуен Динь Нам. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Нгуен Динь Нам. K3340
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Администратор гостиницы
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Нгуен Динь Нам. K3340" class="md-nav__button md-logo" aria-label="Веб-программирование. Нгуен Динь Нам. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Нгуен Динь Нам. K3340
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_2_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 2.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_2_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 2.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_2_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 2.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_study_board/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TStudy — Доска домашних заданий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../report_3_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../report_3_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 3.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Администратор гостиницы
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Администратор гостиницы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#django-django-rest-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализация серверной части приложения средствами Django и Django REST Framework
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Постановка задачи
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Проектирование базы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Проектирование базы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Структура базы данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Связи между моделями
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Ограничения целостности и бизнес-правила
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Реализация базы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Реализация базы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Создание проекта Django и реализация моделей
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-postgresql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Подключение PostgreSQL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Создание и применение миграций
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Проверка структуры базы данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Настройка панели администратора
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Создание тестовых данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Создание тестовых данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. Типы номеров, этажи и номера
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. Клиенты и периоды проживания
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3. Сотрудники и графики уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4. Проверка заполнения базы данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Реализация REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Реализация REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Сериализаторы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.1. Сериализаторы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка входных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка периодов проживания
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка вместимости номера
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка графиков уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Представления
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3. Маршрутизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4. Проверка CRUD-эндпоинтов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.4. Проверка CRUD-эндпоинтов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Получение списка объектов — GET
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Создание объекта — POST
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#put" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Полное обновление объекта — PUT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Удаление объекта — DELETE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Частичное обновление объекта — PATCH
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка защиты связанных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка валидации входных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка доступности ресурсов API
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5. Вложенная сериализация
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.5. Вложенная сериализация">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#one-to-many" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «один ко многим» (One-to-Many)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#many-to-many" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «многие ко многим» (Many-to-Many)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Реализация бизнес-запросов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Реализация бизнес-запросов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1. Клиенты, проживавшие в заданном номере
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2. Количество клиентов из заданного города
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3. Сотрудники, убирающие номер клиента
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4. Количество свободных номеров
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5. Клиенты, проживавшие в те же дни
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#76" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.6. Квартальный отчёт
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.6. Квартальный отчёт">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#iv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отчёт за IV квартал
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отчёт за период без проживаний
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка входных параметров
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#77" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7. Операции администратора гостиницы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.7. Операции администратора гостиницы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#771" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.1. Приём сотрудника на работу
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#772" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.2. Изменение графика уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка пересечения графиков уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#773" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.3. Увольнение сотрудника
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#774" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.4. Заселение клиента
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#775" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.5. Выселение клиента
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Регистрация и авторизация с помощью Djoser
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Регистрация и авторизация с помощью Djoser">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. Подключение и настройка Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2. Регистрация пользователя
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3. Авторизация по токену
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4. Получение информации о текущем пользователе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5. Проверка доступа к защищённому API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#86" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.6. Выход из системы
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Документация API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Документация API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1. CRUD-эндпоинты
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.1. CRUD-эндпоинты">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поля запросов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенная сериализация
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2. Бизнес-запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.2. Бизнес-запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Описание параметров
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура ответов
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3. Операции администратора
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#94" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.4. Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#95" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.5. Коды ответов сервера
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#django-django-rest-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализация серверной части приложения средствами Django и Django REST Framework
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Постановка задачи
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Проектирование базы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Проектирование базы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Структура базы данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Связи между моделями
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Ограничения целостности и бизнес-правила
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Реализация базы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Реализация базы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Создание проекта Django и реализация моделей
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-postgresql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Подключение PostgreSQL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Создание и применение миграций
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Проверка структуры базы данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Настройка панели администратора
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Создание тестовых данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Создание тестовых данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. Типы номеров, этажи и номера
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. Клиенты и периоды проживания
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3. Сотрудники и графики уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4. Проверка заполнения базы данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Реализация REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Реализация REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Сериализаторы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.1. Сериализаторы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка входных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка периодов проживания
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка вместимости номера
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка графиков уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Представления
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3. Маршрутизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4. Проверка CRUD-эндпоинтов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.4. Проверка CRUD-эндпоинтов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Получение списка объектов — GET
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Создание объекта — POST
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#put" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Полное обновление объекта — PUT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Удаление объекта — DELETE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Частичное обновление объекта — PATCH
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка защиты связанных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка валидации входных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка доступности ресурсов API
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5. Вложенная сериализация
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.5. Вложенная сериализация">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#one-to-many" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «один ко многим» (One-to-Many)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#many-to-many" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Связь «многие ко многим» (Many-to-Many)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Реализация бизнес-запросов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Реализация бизнес-запросов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1. Клиенты, проживавшие в заданном номере
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2. Количество клиентов из заданного города
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3. Сотрудники, убирающие номер клиента
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4. Количество свободных номеров
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5. Клиенты, проживавшие в те же дни
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#76" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.6. Квартальный отчёт
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.6. Квартальный отчёт">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#iv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отчёт за IV квартал
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отчёт за период без проживаний
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка входных параметров
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#77" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7. Операции администратора гостиницы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.7. Операции администратора гостиницы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#771" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.1. Приём сотрудника на работу
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#772" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.2. Изменение графика уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка пересечения графиков уборки
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#773" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.3. Увольнение сотрудника
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#774" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.4. Заселение клиента
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#775" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7.5. Выселение клиента
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Регистрация и авторизация с помощью Djoser
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Регистрация и авторизация с помощью Djoser">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. Подключение и настройка Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2. Регистрация пользователя
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3. Авторизация по токену
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4. Получение информации о текущем пользователе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5. Проверка доступа к защищённому API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#86" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.6. Выход из системы
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Документация API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Документация API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1. CRUD-эндпоинты
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.1. CRUD-эндпоинты">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поля запросов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенная сериализация
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2. Бизнес-запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.2. Бизнес-запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Описание параметров
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура ответов
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3. Операции администратора
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#94" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.4. Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#95" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.5. Коды ответов сервера
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no-3">Лабораторная работа № 3</h1>
+<h2 id="django-django-rest-framework">Реализация серверной части приложения средствами Django и Django REST Framework</h2>
+<p><strong>Студент:</strong> Нгуен Динь Нам<br />
+<strong>Группа:</strong> K3340<br />
+<strong>Вариант:</strong> Администратор гостиницы</p>
+<h2 id="1">1. Постановка задачи</h2>
+<p>Цель лабораторной работы — освоение практических навыков разработки REST API средствами Django и Django REST Framework.</p>
+<p>В рамках выбранного варианта разрабатывается серверная часть информационной системы гостиницы. Приложение предназначено для учёта номерного фонда, регистрации клиентов, хранения сведений об их проживании, а также управления графиками уборки этажей.</p>
+<p>Система должна предоставлять возможность получения и изменения данных, выполнения запросов, связанных с проживанием клиентов и работой сотрудников, а также расчёта стоимости проживания. Для хранения информации используется PostgreSQL, а регистрация и авторизация пользователей реализуются средствами Djoser.</p>
+<h2 id="2">2. Проектирование базы данных</h2>
+<h3 id="21">2.1. Структура базы данных</h3>
+<p>При проектировании базы данных были выделены семь сущностей, отражающих основные объекты и процессы деятельности гостиницы.</p>
+<table>
+<thead>
+<tr>
+<th>Модель</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RoomType</code></td>
+<td>Хранение типов номеров, их вместимости и стоимости проживания за сутки</td>
+</tr>
+<tr>
+<td><code>Floor</code></td>
+<td>Хранение информации об этажах гостиницы</td>
+</tr>
+<tr>
+<td><code>Room</code></td>
+<td>Учёт номеров с указанием этажа, типа и телефона</td>
+</tr>
+<tr>
+<td><code>Client</code></td>
+<td>Хранение паспортных данных, ФИО и города проживания клиентов</td>
+</tr>
+<tr>
+<td><code>Stay</code></td>
+<td>Учёт периодов проживания клиентов в номерах</td>
+</tr>
+<tr>
+<td><code>Employee</code></td>
+<td>Хранение сведений о сотрудниках и периодах их работы</td>
+</tr>
+<tr>
+<td><code>CleaningSchedule</code></td>
+<td>Распределение сотрудников по этажам и дням уборки</td>
+</tr>
+</tbody>
+</table>
+<p>Информация о вместимости и стоимости проживания вынесена в отдельную модель <code>RoomType</code>, поскольку несколько номеров могут относиться к одному типу. Благодаря этому одинаковые характеристики не дублируются в каждой записи о номере.</p>
+<p>Этажи также представлены отдельной сущностью <code>Floor</code>. Такое решение позволяет использовать сведения об этажах как при размещении клиентов, так и при составлении графиков работы сотрудников.</p>
+<p>Для хранения истории проживания и изменений графиков уборки предусмотрены промежуточные модели <code>Stay</code> и <code>CleaningSchedule</code>.</p>
+<h3 id="22">2.2. Связи между моделями</h3>
+<p>Структура базы данных включает связи «один ко многим» и «многие ко многим».</p>
+<table>
+<thead>
+<tr>
+<th>Связанные модели</th>
+<th>Тип связи</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RoomType</code> — <code>Room</code></td>
+<td>1:N</td>
+</tr>
+<tr>
+<td><code>Floor</code> — <code>Room</code></td>
+<td>1:N</td>
+</tr>
+<tr>
+<td><code>Client</code> — <code>Stay</code></td>
+<td>1:N</td>
+</tr>
+<tr>
+<td><code>Room</code> — <code>Stay</code></td>
+<td>1:N</td>
+</tr>
+<tr>
+<td><code>Employee</code> — <code>CleaningSchedule</code></td>
+<td>1:N</td>
+</tr>
+<tr>
+<td><code>Floor</code> — <code>CleaningSchedule</code></td>
+<td>1:N</td>
+</tr>
+<tr>
+<td><code>Client</code> — <code>Room</code></td>
+<td>M:N через <code>Stay</code></td>
+</tr>
+<tr>
+<td><code>Employee</code> — <code>Floor</code></td>
+<td>M:N через <code>CleaningSchedule</code></td>
+</tr>
+</tbody>
+</table>
+<p>Каждый номер относится к определённому типу и расположен на одном этаже. При этом одному типу и одному этажу может соответствовать несколько номеров.</p>
+<p>Связь между клиентами и номерами имеет более сложную структуру. В течение определённого периода клиент проживает в конкретном номере, однако при повторном посещении гостиницы ему может быть предоставлен другой номер. В свою очередь, один номер может использоваться разными клиентами как в разные периоды, так и одновременно в пределах установленной вместимости.</p>
+<p>Для представления такой связи используется промежуточная модель <code>Stay</code>, которая дополнительно содержит даты заселения и выселения.</p>
+<p>Аналогичным образом организовано распределение сотрудников по этажам. Сотрудник может выполнять уборку на нескольких этажах в разные дни недели, а за одним этажом могут быть закреплены несколько сотрудников. Модель <code>CleaningSchedule</code> позволяет учитывать не только день уборки, но и период действия соответствующего назначения.</p>
+<p><img alt="ER-диаграмма базы данных гостиницы" src="../img/hotel/image.png" /></p>
+<h3 id="23-">2.3. Ограничения целостности и бизнес-правила</h3>
+<p>При разработке модели данных предусмотрены ограничения, обеспечивающие согласованность хранимой информации.</p>
+<table>
+<thead>
+<tr>
+<th>Ограничение</th>
+<th>Способ реализации</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Уникальность номера комнаты</td>
+<td><code>unique=True</code></td>
+</tr>
+<tr>
+<td>Уникальность номера паспорта клиента</td>
+<td><code>unique=True</code></td>
+</tr>
+<tr>
+<td>Уникальность номера этажа</td>
+<td><code>unique=True</code></td>
+</tr>
+<tr>
+<td>Уникальность названия и вместимости типа номера</td>
+<td><code>unique=True</code></td>
+</tr>
+<tr>
+<td>Вместимость номера от одного до трёх человек</td>
+<td><code>CheckConstraint</code></td>
+</tr>
+<tr>
+<td>Положительная стоимость проживания</td>
+<td><code>CheckConstraint</code></td>
+</tr>
+<tr>
+<td>Дата выселения позже даты заселения</td>
+<td><code>CheckConstraint</code></td>
+</tr>
+<tr>
+<td>Дата увольнения не раньше даты приёма на работу</td>
+<td><code>CheckConstraint</code></td>
+</tr>
+<tr>
+<td>День недели принимает значения от 1 до 7</td>
+<td><code>CheckConstraint</code></td>
+</tr>
+<tr>
+<td>Дата окончания действия графика не раньше даты его начала</td>
+<td><code>CheckConstraint</code></td>
+</tr>
+</tbody>
+</table>
+<p>Помимо ограничений на значения отдельных полей, для внешних ключей используется параметр <code>on_delete=models.PROTECT</code>. Он препятствует удалению объектов, на которые ссылаются другие записи. Например, номер нельзя удалить, пока в базе данных хранится связанная с ним информация о проживании клиентов.</p>
+<p>При этом некоторые бизнес-правила требуют проверки нескольких записей одновременно. К ним относятся контроль вместимости номера, отсутствие пересекающихся периодов проживания одного клиента и соответствие графика уборки периоду работы сотрудника.</p>
+<p>Проверка этих условий предусмотрена на этапе реализации логики API.</p>
+<h2 id="3">3. Реализация базы данных</h2>
+<h3 id="31-django">3.1. Создание проекта Django и реализация моделей</h3>
+<p>Для выполнения основной части лабораторной работы в каталоге <code>laboratory_work_3/hotel</code> создан отдельный Django-проект <code>hotel_project</code> и приложение <code>hotel_app</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">-m</span> <span class="n">django</span> <span class="n">startproject</span> <span class="n">hotel_project</span> <span class="p">.</span>
+<span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">startapp</span> <span class="n">hotel_app</span>
+</code></pre></div>
+<p>Приложение и библиотека Django REST Framework подключены в файле <code>hotel_project/settings.py</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">INSTALLED_APPS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s1">'django.contrib.admin'</span><span class="p">,</span>
+    <span class="s1">'django.contrib.auth'</span><span class="p">,</span>
+    <span class="s1">'django.contrib.contenttypes'</span><span class="p">,</span>
+    <span class="s1">'django.contrib.sessions'</span><span class="p">,</span>
+    <span class="s1">'django.contrib.messages'</span><span class="p">,</span>
+    <span class="s1">'django.contrib.staticfiles'</span><span class="p">,</span>
+    <span class="s1">'rest_framework'</span><span class="p">,</span>
+    <span class="s1">'hotel_app'</span><span class="p">,</span>
+<span class="p">]</span>
+</code></pre></div>
+<p>В соответствии с требованиями к типам данных изменён стандартный тип автоматически создаваемых первичных ключей:</p>
+<div class="highlight"><pre><span></span><code><span class="n">DEFAULT_AUTO_FIELD</span> <span class="o">=</span> <span class="s1">'django.db.models.AutoField'</span>
+</code></pre></div>
+<p>Такая же настройка указана в файле <code>hotel_app/apps.py</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">django.apps</span><span class="w"> </span><span class="kn">import</span> <span class="n">AppConfig</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">HotelAppConfig</span><span class="p">(</span><span class="n">AppConfig</span><span class="p">):</span>
+    <span class="n">default_auto_field</span> <span class="o">=</span> <span class="s1">'django.db.models.AutoField'</span>
+    <span class="n">name</span> <span class="o">=</span> <span class="s1">'hotel_app'</span>
+</code></pre></div>
+<p>В результате для идентификаторов моделей используется <code>AutoField</code>, которому в PostgreSQL соответствует тип <code>integer</code>.</p>
+<p>Все семь моделей предметной области определены в файле <code>hotel_app/models.py</code>.</p>
+<p>Для описания связей «один ко многим» применяется поле <code>ForeignKey</code>. Например, модель <code>Room</code> содержит ссылки на этаж и тип номера:</p>
+<div class="highlight"><pre><span></span><code><span class="n">floor</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ForeignKey</span><span class="p">(</span>
+    <span class="n">Floor</span><span class="p">,</span>
+    <span class="n">on_delete</span><span class="o">=</span><span class="n">models</span><span class="o">.</span><span class="n">PROTECT</span><span class="p">,</span>
+    <span class="n">related_name</span><span class="o">=</span><span class="s2">"rooms"</span><span class="p">,</span>
+    <span class="n">verbose_name</span><span class="o">=</span><span class="s2">"Этаж"</span>
+<span class="p">)</span>
+
+<span class="n">room_type</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ForeignKey</span><span class="p">(</span>
+    <span class="n">RoomType</span><span class="p">,</span>
+    <span class="n">on_delete</span><span class="o">=</span><span class="n">models</span><span class="o">.</span><span class="n">PROTECT</span><span class="p">,</span>
+    <span class="n">related_name</span><span class="o">=</span><span class="s2">"rooms"</span><span class="p">,</span>
+    <span class="n">verbose_name</span><span class="o">=</span><span class="s2">"Тип номера"</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Параметр <code>related_name</code> обеспечивает доступ к связанным объектам в обратном направлении. В частности, через <code>floor.rooms</code> можно получить номера, расположенные на определённом этаже.</p>
+<p>Связь между клиентами и номерами описана в модели <code>Client</code> с помощью поля <code>ManyToManyField</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">rooms</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ManyToManyField</span><span class="p">(</span>
+    <span class="n">Room</span><span class="p">,</span>
+    <span class="n">through</span><span class="o">=</span><span class="s2">"Stay"</span><span class="p">,</span>
+    <span class="n">related_name</span><span class="o">=</span><span class="s2">"clients"</span><span class="p">,</span>
+    <span class="n">verbose_name</span><span class="o">=</span><span class="s2">"Номера"</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>В качестве промежуточной модели указана <code>Stay</code>. Помимо внешних ключей, она содержит информацию о периоде проживания:</p>
+<div class="highlight"><pre><span></span><code><span class="n">check_in</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">(</span>
+    <span class="n">verbose_name</span><span class="o">=</span><span class="s2">"Дата заселения"</span>
+<span class="p">)</span>
+
+<span class="n">check_out</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">DateField</span><span class="p">(</span>
+    <span class="n">null</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">blank</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">verbose_name</span><span class="o">=</span><span class="s2">"Дата выселения"</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Если дата выселения отсутствует, в базе данных хранится значение <code>NULL</code>.</p>
+<p>Для исключения некорректных периодов проживания в классе <code>Meta</code> модели определено ограничение:</p>
+<div class="highlight"><pre><span></span><code><span class="n">constraints</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="n">models</span><span class="o">.</span><span class="n">CheckConstraint</span><span class="p">(</span>
+        <span class="n">check</span><span class="o">=</span><span class="p">(</span>
+            <span class="n">Q</span><span class="p">(</span><span class="n">check_out__isnull</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+            <span class="o">|</span> <span class="n">Q</span><span class="p">(</span><span class="n">check_out__gt</span><span class="o">=</span><span class="n">models</span><span class="o">.</span><span class="n">F</span><span class="p">(</span><span class="s2">"check_in"</span><span class="p">))</span>
+        <span class="p">),</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"stay_valid_dates"</span>
+    <span class="p">)</span>
+<span class="p">]</span>
+</code></pre></div>
+<p>Ограничение допускает отсутствие даты выселения либо требует, чтобы она была позже даты заселения.</p>
+<p>Связь между сотрудниками и этажами реализована по аналогичному принципу:</p>
+<div class="highlight"><pre><span></span><code><span class="n">floors</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ManyToManyField</span><span class="p">(</span>
+    <span class="n">Floor</span><span class="p">,</span>
+    <span class="n">through</span><span class="o">=</span><span class="s2">"CleaningSchedule"</span><span class="p">,</span>
+    <span class="n">related_name</span><span class="o">=</span><span class="s2">"employees"</span><span class="p">,</span>
+    <span class="n">verbose_name</span><span class="o">=</span><span class="s2">"Этажи"</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Промежуточная модель <code>CleaningSchedule</code> содержит внешние ключи сотрудника и этажа, день недели и даты действия графика. Благодаря этому изменение распределения обязанностей не требует удаления сведений о предыдущих назначениях.</p>
+<p>Для проверки конфигурации проекта и объявленных моделей выполнена команда:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">check</span>
+</code></pre></div>
+<p>Результат проверки:</p>
+<div class="highlight"><pre><span></span><code>System check identified no issues (0 silenced).
+</code></pre></div>
+<h3 id="32-postgresql">3.2. Подключение PostgreSQL</h3>
+<p>Для приложения гостиницы создана отдельная база данных <code>hotel_db</code> в PostgreSQL.</p>
+<p><img alt="Создание базы данных PostgreSQL" src="../img/hotel/image-1.png" /></p>
+<p>Подключение к базе данных настроено в файле <code>hotel_project/settings.py</code>. Вместо SQLite используется PostgreSQL:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">DATABASES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">'default'</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s1">'ENGINE'</span><span class="p">:</span> <span class="s1">'django.db.backends.postgresql'</span><span class="p">,</span>
+        <span class="s1">'NAME'</span><span class="p">:</span> <span class="s1">'hotel_db'</span><span class="p">,</span>
+        <span class="s1">'USER'</span><span class="p">:</span> <span class="s1">'postgres'</span><span class="p">,</span>
+        <span class="s1">'PASSWORD'</span><span class="p">:</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'DJANGO_DB_PASSWORD'</span><span class="p">),</span>
+        <span class="s1">'HOST'</span><span class="p">:</span> <span class="s1">'localhost'</span><span class="p">,</span>
+        <span class="s1">'PORT'</span><span class="p">:</span> <span class="s1">'5432'</span><span class="p">,</span>
+    <span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Для взаимодействия Django с PostgreSQL используется драйвер <code>psycopg2</code>. Пароль пользователя базы данных передаётся через переменную окружения <code>DJANGO_DB_PASSWORD</code> и не хранится непосредственно в исходном коде.</p>
+<p>Проверка подключения выполняется через интерактивную оболочку Django:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">django.db</span><span class="w"> </span><span class="kn">import</span> <span class="n">connection</span>
+
+<span class="n">connection</span><span class="o">.</span><span class="n">ensure_connection</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">connection</span><span class="o">.</span><span class="n">vendor</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">connection</span><span class="o">.</span><span class="n">settings_dict</span><span class="p">[</span><span class="s2">"NAME"</span><span class="p">])</span>
+</code></pre></div>
+<p>Дополнительно имя текущей базы данных и пользователя можно получить с помощью SQL-запроса:</p>
+<div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">connection</span><span class="o">.</span><span class="n">cursor</span><span class="p">()</span> <span class="k">as</span> <span class="n">cursor</span><span class="p">:</span>
+    <span class="n">cursor</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="s2">"SELECT current_database(), current_user;"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">cursor</span><span class="o">.</span><span class="n">fetchone</span><span class="p">())</span>
+</code></pre></div>
+<p><img alt="Проверка подключения к PostgreSQL" src="../img/hotel/image-2.png" /></p>
+<h3 id="33">3.3. Создание и применение миграций</h3>
+<p>После определения моделей сформирована начальная миграция приложения:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">makemigrations</span> <span class="n">hotel_app</span>
+</code></pre></div>
+<p>Django создал файл <code>hotel_app/migrations/0001_initial.py</code>, в котором описаны семь моделей, связи между ними и шесть ограничений <code>CheckConstraint</code>.</p>
+<p><img alt="Создание начальной миграции" src="../img/hotel/image-3.png" /></p>
+<p>Перед применением миграции проверен тип первичных ключей в сгенерированном файле:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">Select-String</span> <span class="n">-Path</span> <span class="p">.\</span><span class="n">hotel_app</span><span class="p">\</span><span class="n">migrations</span><span class="p">\</span><span class="n">0001_initial</span><span class="p">.</span><span class="n">py</span> <span class="n">-Pattern</span> <span class="s2">"AutoField"</span>
+</code></pre></div>
+<p>Все семь моделей используют поле <code>AutoField</code>.</p>
+<p>Для создания таблиц в PostgreSQL выполнена команда:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">migrate</span>
+</code></pre></div>
+<p>Состояние миграций проверено отдельно:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">showmigrations</span> <span class="n">hotel_app</span>
+</code></pre></div>
+<p>В результате получен следующий вывод:</p>
+<div class="highlight"><pre><span></span><code>hotel_app
+ [X] 0001_initial
+</code></pre></div>
+<p>Отметка <code>[X]</code> указывает на то, что начальная миграция приложения успешно применена.</p>
+<p><img alt="Применение миграций" src="../img/hotel/image-4.png" /></p>
+<h3 id="34">3.4. Проверка структуры базы данных</h3>
+<p>Для проверки фактической структуры базы данных использован инструмент Query Tool в pgAdmin 4.</p>
+<p>Следующий SQL-запрос позволяет получить названия созданных таблиц приложения и типы их первичных ключей:</p>
+<div class="highlight"><pre><span></span><code><span class="k">SELECT</span>
+<span class="w">    </span><span class="k">table_name</span><span class="p">,</span>
+<span class="w">    </span><span class="k">column_name</span><span class="p">,</span>
+<span class="w">    </span><span class="n">data_type</span>
+<span class="k">FROM</span><span class="w"> </span><span class="n">information_schema</span><span class="p">.</span><span class="n">columns</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">table_schema</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'public'</span>
+<span class="w">    </span><span class="k">AND</span><span class="w"> </span><span class="k">table_name</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="s1">'hotel_app_%'</span>
+<span class="w">    </span><span class="k">AND</span><span class="w"> </span><span class="k">column_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'id'</span>
+<span class="k">ORDER</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="k">table_name</span><span class="p">;</span>
+</code></pre></div>
+<p>В результате получены семь записей, соответствующих моделям предметной области.</p>
+<p><img alt="Проверка структуры таблиц PostgreSQL" src="../img/hotel/image-5.png" /></p>
+<p>Для каждой таблицы столбец <code>id</code> имеет тип <code>integer</code>. Следовательно, настройка <code>AutoField</code> корректно отразилась на физической структуре базы данных, а тип <code>bigint</code> для первичных ключей разработанных моделей не используется.</p>
+<h2 id="4">4. Настройка панели администратора</h2>
+<p>Для управления данными гостиницы используется встроенная
+административная панель Django. В файле <code>hotel_app/admin.py</code>
+зарегистрированы все модели предметной области, для которых
+настроено отображение записей, поиск и фильтрация.</p>
+<p>Например, для модели <code>Room</code> определён следующий класс:</p>
+<div class="highlight"><pre><span></span><code><span class="nd">@admin</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="n">Room</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">RoomAdmin</span><span class="p">(</span><span class="n">admin</span><span class="o">.</span><span class="n">ModelAdmin</span><span class="p">):</span>
+    <span class="n">list_display</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"number"</span><span class="p">,</span> <span class="s2">"floor"</span><span class="p">,</span> <span class="s2">"room_type"</span><span class="p">,</span> <span class="s2">"phone"</span><span class="p">)</span>
+    <span class="n">list_filter</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"floor"</span><span class="p">,</span> <span class="s2">"room_type"</span><span class="p">)</span>
+    <span class="n">search_fields</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"number"</span><span class="p">,</span> <span class="s2">"phone"</span><span class="p">)</span>
+</code></pre></div>
+<p>Параметр <code>list_display</code> определяет состав столбцов в списке
+номеров, а <code>list_filter</code> позволяет отбирать номера по этажу
+и типу. Поиск выполняется по номеру комнаты или телефону.</p>
+<p>При настройке модели <code>Stay</code> дополнительно используется
+поиск по полям связанных объектов:</p>
+<div class="highlight"><pre><span></span><code><span class="nd">@admin</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="n">Stay</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">StayAdmin</span><span class="p">(</span><span class="n">admin</span><span class="o">.</span><span class="n">ModelAdmin</span><span class="p">):</span>
+    <span class="n">list_display</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="s2">"id"</span><span class="p">,</span> <span class="s2">"client"</span><span class="p">,</span> <span class="s2">"room"</span><span class="p">,</span> <span class="s2">"check_in"</span><span class="p">,</span> <span class="s2">"check_out"</span>
+    <span class="p">)</span>
+    <span class="n">list_filter</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"check_in"</span><span class="p">,</span> <span class="s2">"check_out"</span><span class="p">,</span> <span class="s2">"room"</span><span class="p">)</span>
+    <span class="n">search_fields</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"client__last_name"</span><span class="p">,</span> <span class="s2">"room__number"</span><span class="p">)</span>
+</code></pre></div>
+<p>Такая настройка позволяет находить сведения о проживании
+по фамилии клиента или номеру комнаты.</p>
+<p>Для доступа к административной панели создан суперпользователь:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">createsuperuser</span>
+</code></pre></div>
+<p>После запуска сервера административная панель доступна
+по адресу <code>http://127.0.0.1:8000/admin/</code>.</p>
+<p>В разделе <code>HOTEL_APP</code> отображаются все семь моделей
+гостиницы с доступными действиями добавления и редактирования
+записей.</p>
+<p><img alt="Административная панель Django" src="../img/hotel/image-6.png" /></p>
+<h2 id="5">5. Создание тестовых данных</h2>
+<p>Для проверки связей между моделями и последующего
+тестирования REST API база данных гостиницы заполнена
+тестовыми записями. Набор данных охватывает различные
+ситуации, возникающие при размещении клиентов
+и распределении обязанностей сотрудников.</p>
+<p>Заполнение выполняется средствами Django ORM через
+интерактивную оболочку:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">manage</span><span class="p">.</span><span class="n">py</span> <span class="n">shell</span>
+</code></pre></div>
+<p>Для работы с моделями, датами и денежными значениями
+импортированы необходимые компоненты:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">hotel_app.models</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">RoomType</span><span class="p">,</span>
+    <span class="n">Floor</span><span class="p">,</span>
+    <span class="n">Room</span><span class="p">,</span>
+    <span class="n">Client</span><span class="p">,</span>
+    <span class="n">Stay</span><span class="p">,</span>
+    <span class="n">Employee</span><span class="p">,</span>
+    <span class="n">CleaningSchedule</span>
+<span class="p">)</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">date</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">decimal</span><span class="w"> </span><span class="kn">import</span> <span class="n">Decimal</span>
+</code></pre></div>
+<p>При создании объектов используется метод <code>get_or_create()</code>.
+Он позволяет получить существующую запись или добавить
+новую, если объект с указанными параметрами отсутствует.</p>
+<p>Все персональные данные и тарифы, используемые
+при заполнении базы данных, являются тестовыми.</p>
+<h3 id="51">5.1. Типы номеров, этажи и номера</h3>
+<p>Сначала определены три типа номеров, различающихся
+вместимостью и стоимостью проживания за сутки.</p>
+<table>
+<thead>
+<tr>
+<th>Тип номера</th>
+<th style="text-align: right;">Вместимость</th>
+<th style="text-align: right;">Стоимость за сутки, руб.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Одноместный</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2000</td>
+</tr>
+<tr>
+<td>Двухместный</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3500</td>
+</tr>
+<tr>
+<td>Трёхместный</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5000</td>
+</tr>
+</tbody>
+</table>
+<p>Например, одноместный номер представлен следующим типом:</p>
+<div class="highlight"><pre><span></span><code><span class="n">single</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">RoomType</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">capacity</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Одноместный"</span><span class="p">,</span>
+        <span class="s2">"price_per_day"</span><span class="p">:</span> <span class="n">Decimal</span><span class="p">(</span><span class="s2">"2000.00"</span><span class="p">)</span>
+    <span class="p">}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Для денежных значений используется тип <code>Decimal</code>,
+который позволяет хранить стоимость без погрешностей,
+характерных для чисел с плавающей точкой.</p>
+<p>После создания типов номеров добавлены три этажа:</p>
+<div class="highlight"><pre><span></span><code><span class="n">floor1</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Floor</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span><span class="n">number</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">floor2</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Floor</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span><span class="n">number</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">floor3</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Floor</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span><span class="n">number</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+</code></pre></div>
+<p>На каждом этаже размещено по два номера. При создании
+записи указываются соответствующий этаж, тип номера
+и внутренний телефон гостиницы.</p>
+<div class="highlight"><pre><span></span><code><span class="n">room101</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Room</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">number</span><span class="o">=</span><span class="s2">"101"</span><span class="p">,</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">"floor"</span><span class="p">:</span> <span class="n">floor1</span><span class="p">,</span>
+        <span class="s2">"room_type"</span><span class="p">:</span> <span class="n">single</span><span class="p">,</span>
+        <span class="s2">"phone"</span><span class="p">:</span> <span class="s2">"101"</span>
+    <span class="p">}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Аналогичным способом сформированы остальные номера:</p>
+<table>
+<thead>
+<tr>
+<th>Номер</th>
+<th style="text-align: right;">Этаж</th>
+<th>Тип номера</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>101</td>
+<td style="text-align: right;">1</td>
+<td>Одноместный</td>
+</tr>
+<tr>
+<td>102</td>
+<td style="text-align: right;">1</td>
+<td>Двухместный</td>
+</tr>
+<tr>
+<td>201</td>
+<td style="text-align: right;">2</td>
+<td>Трёхместный</td>
+</tr>
+<tr>
+<td>202</td>
+<td style="text-align: right;">2</td>
+<td>Одноместный</td>
+</tr>
+<tr>
+<td>301</td>
+<td style="text-align: right;">3</td>
+<td>Двухместный</td>
+</tr>
+<tr>
+<td>302</td>
+<td style="text-align: right;">3</td>
+<td>Трёхместный</td>
+</tr>
+</tbody>
+</table>
+<p>Для проверки созданных записей выполнена выборка,
+в которой используются поля связанных моделей:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">room</span> <span class="ow">in</span> <span class="n">Room</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="n">room</span><span class="o">.</span><span class="n">number</span><span class="p">,</span>
+        <span class="n">room</span><span class="o">.</span><span class="n">floor</span><span class="o">.</span><span class="n">number</span><span class="p">,</span>
+        <span class="n">room</span><span class="o">.</span><span class="n">room_type</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+        <span class="n">room</span><span class="o">.</span><span class="n">room_type</span><span class="o">.</span><span class="n">capacity</span><span class="p">,</span>
+        <span class="n">room</span><span class="o">.</span><span class="n">room_type</span><span class="o">.</span><span class="n">price_per_day</span>
+    <span class="p">)</span>
+</code></pre></div>
+<p>Через поля <code>floor</code> и <code>room_type</code> доступны сведения
+об этаже, вместимости и стоимости проживания,
+хотя непосредственно в модели <code>Room</code> эти характеристики
+не хранятся.</p>
+<p><img alt="Проверка данных о номерах гостиницы" src="../img/hotel/image-7.png" /></p>
+<h3 id="52">5.2. Клиенты и периоды проживания</h3>
+<p>Для проверки операций с клиентами добавлены шесть записей
+с различными паспортными данными и городами проживания.</p>
+<table>
+<thead>
+<tr>
+<th>Клиент</th>
+<th>Город</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Иванов Алексей Сергеевич</td>
+<td>Москва</td>
+</tr>
+<tr>
+<td>Петров Дмитрий Андреевич</td>
+<td>Казань</td>
+</tr>
+<tr>
+<td>Смирнова Анна Игоревна</td>
+<td>Санкт-Петербург</td>
+</tr>
+<tr>
+<td>Кузнецова Мария Олеговна</td>
+<td>Москва</td>
+</tr>
+<tr>
+<td>Соколов Михаил Петрович</td>
+<td>Новосибирск</td>
+</tr>
+<tr>
+<td>Волкова Елена Александровна</td>
+<td>Казань</td>
+</tr>
+</tbody>
+</table>
+<p>При создании клиента поиск существующей записи выполняется
+по номеру паспорта, поскольку данное поле является
+уникальным.</p>
+<div class="highlight"><pre><span></span><code><span class="n">client1</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Client</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">passport_number</span><span class="o">=</span><span class="s2">"4518367294"</span><span class="p">,</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">"last_name"</span><span class="p">:</span> <span class="s2">"Иванов"</span><span class="p">,</span>
+        <span class="s2">"first_name"</span><span class="p">:</span> <span class="s2">"Алексей"</span><span class="p">,</span>
+        <span class="s2">"patronymic"</span><span class="p">:</span> <span class="s2">"Сергеевич"</span><span class="p">,</span>
+        <span class="s2">"city"</span><span class="p">:</span> <span class="s2">"Москва"</span>
+    <span class="p">}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>После заполнения сведений о клиентах созданы записи
+модели <code>Stay</code>, связывающие клиентов с номерами
+на определённый период.</p>
+<div class="highlight"><pre><span></span><code><span class="n">stay1</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Stay</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">client</span><span class="o">=</span><span class="n">client1</span><span class="p">,</span>
+    <span class="n">room</span><span class="o">=</span><span class="n">room101</span><span class="p">,</span>
+    <span class="n">check_in</span><span class="o">=</span><span class="n">date</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span><span class="s2">"check_out"</span><span class="p">:</span> <span class="n">date</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">4</span><span class="p">)}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>При формировании тестовых данных учитываются повторные
+посещения гостиницы, одновременное проживание нескольких
+клиентов в одном номере и отсутствие даты выселения.</p>
+<table>
+<thead>
+<tr>
+<th>Клиент</th>
+<th>Номер</th>
+<th>Дата заселения</th>
+<th>Дата выселения</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Иванов Алексей</td>
+<td>101</td>
+<td>01.12.2026</td>
+<td>04.12.2026</td>
+</tr>
+<tr>
+<td>Иванов Алексей</td>
+<td>102</td>
+<td>08.12.2026</td>
+<td>12.12.2026</td>
+</tr>
+<tr>
+<td>Петров Дмитрий</td>
+<td>102</td>
+<td>09.12.2026</td>
+<td>13.12.2026</td>
+</tr>
+<tr>
+<td>Смирнова Анна</td>
+<td>201</td>
+<td>06.12.2026</td>
+<td>11.12.2026</td>
+</tr>
+<tr>
+<td>Кузнецова Мария</td>
+<td>201</td>
+<td>07.12.2026</td>
+<td>11.12.2026</td>
+</tr>
+<tr>
+<td>Соколов Михаил</td>
+<td>202</td>
+<td>02.12.2026</td>
+<td>05.12.2026</td>
+</tr>
+<tr>
+<td>Соколов Михаил</td>
+<td>301</td>
+<td>09.12.2026</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Волкова Елена</td>
+<td>201</td>
+<td>08.12.2026</td>
+<td>12.12.2026</td>
+</tr>
+</tbody>
+</table>
+<p>В частности, номер 102 используется двумя клиентами
+в пересекающиеся периоды, а в номере 201 одновременно
+могут проживать три человека. Эти записи необходимы
+для последующей проверки вместимости номеров.</p>
+<p>Для одного из периодов проживания дата выселения
+не указана. Такой случай представлен значением <code>NULL</code>
+и учитывается отдельно при выполнении запросов
+по датам и расчёте стоимости проживания.</p>
+<p>Связь между клиентами и номерами проверена
+в обоих направлениях:</p>
+<div class="highlight"><pre><span></span><code><span class="n">client1</span><span class="o">.</span><span class="n">rooms</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>
+<span class="n">room201</span><span class="o">.</span><span class="n">clients</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>
+</code></pre></div>
+<p>Первый запрос возвращает номера, в которых проживал
+Иванов Алексей:</p>
+<div class="highlight"><pre><span></span><code>&lt;QuerySet [&lt;Room: 101&gt;, &lt;Room: 102&gt;]&gt;
+</code></pre></div>
+<p>Второй запрос позволяет получить клиентов,
+связанных с номером 201:</p>
+<div class="highlight"><pre><span></span><code>&lt;QuerySet [
+    &lt;Client: Смирнова Анна&gt;,
+    &lt;Client: Кузнецова Мария&gt;,
+    &lt;Client: Волкова Елена&gt;
+]&gt;
+</code></pre></div>
+<p>Обе выборки выполняются через промежуточную модель <code>Stay</code>,
+поэтому для хранения связи не требуется дополнительная
+таблица, не содержащая информации о периодах проживания.</p>
+<p><img alt="Проверка записей о проживании и связанных объектов" src="../img/hotel/image-8.png" /></p>
+<h3 id="53">5.3. Сотрудники и графики уборки</h3>
+<p>Для проверки распределения обязанностей сотрудников
+добавлены четыре записи, одна из которых содержит
+дату увольнения.</p>
+<table>
+<thead>
+<tr>
+<th>Сотрудник</th>
+<th>Дата приёма</th>
+<th>Дата увольнения</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Иванова Ольга Сергеевна</td>
+<td>10.01.2024</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Петрова Наталья Викторовна</td>
+<td>15.03.2025</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Сидорова Елена Андреевна</td>
+<td>01.09.2025</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Морозова Татьяна Игоревна</td>
+<td>01.02.2024</td>
+<td>30.11.2026</td>
+</tr>
+</tbody>
+</table>
+<p>При создании сотрудника указываются ФИО и период работы
+в гостинице.</p>
+<div class="highlight"><pre><span></span><code><span class="n">employee1</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">Employee</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">last_name</span><span class="o">=</span><span class="s2">"Иванова"</span><span class="p">,</span>
+    <span class="n">first_name</span><span class="o">=</span><span class="s2">"Ольга"</span><span class="p">,</span>
+    <span class="n">patronymic</span><span class="o">=</span><span class="s2">"Сергеевна"</span><span class="p">,</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">"hire_date"</span><span class="p">:</span> <span class="n">date</span><span class="p">(</span><span class="mi">2024</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span>
+        <span class="s2">"dismissal_date"</span><span class="p">:</span> <span class="kc">None</span>
+    <span class="p">}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>На основе созданных записей сформированы графики уборки.
+Каждое назначение связывает сотрудника с определённым
+этажом, днём недели и периодом действия графика.</p>
+<div class="highlight"><pre><span></span><code><span class="n">schedule1</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">CleaningSchedule</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">employee</span><span class="o">=</span><span class="n">employee1</span><span class="p">,</span>
+    <span class="n">floor</span><span class="o">=</span><span class="n">floor1</span><span class="p">,</span>
+    <span class="n">weekday</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+    <span class="n">valid_from</span><span class="o">=</span><span class="n">date</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span><span class="s2">"valid_to"</span><span class="p">:</span> <span class="kc">None</span><span class="p">}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Действующие назначения распределены следующим образом:</p>
+<table>
+<thead>
+<tr>
+<th>Сотрудник</th>
+<th style="text-align: right;">Этаж</th>
+<th>Дни уборки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Иванова Ольга</td>
+<td style="text-align: right;">1</td>
+<td>Понедельник, четверг</td>
+</tr>
+<tr>
+<td>Петрова Наталья</td>
+<td style="text-align: right;">2</td>
+<td>Вторник, четверг</td>
+</tr>
+<tr>
+<td>Сидорова Елена</td>
+<td style="text-align: right;">1</td>
+<td>Среда</td>
+</tr>
+<tr>
+<td>Сидорова Елена</td>
+<td style="text-align: right;">3</td>
+<td>Четверг, суббота</td>
+</tr>
+</tbody>
+</table>
+<p>Кроме действующих назначений, сохранён график сотрудника,
+завершившего работу в гостинице:</p>
+<div class="highlight"><pre><span></span><code><span class="n">schedule8</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">CleaningSchedule</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get_or_create</span><span class="p">(</span>
+    <span class="n">employee</span><span class="o">=</span><span class="n">employee4</span><span class="p">,</span>
+    <span class="n">floor</span><span class="o">=</span><span class="n">floor2</span><span class="p">,</span>
+    <span class="n">weekday</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span>
+    <span class="n">valid_from</span><span class="o">=</span><span class="n">date</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+    <span class="n">defaults</span><span class="o">=</span><span class="p">{</span><span class="s2">"valid_to"</span><span class="p">:</span> <span class="n">date</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">30</span><span class="p">)}</span>
+<span class="p">)</span>
+</code></pre></div>
+<p>Наличие завершённого назначения позволяет в дальнейшем
+проверить выборку сотрудников с учётом даты действия
+графика.</p>
+<p>Для получения сведений о сформированных назначениях
+выполнен следующий запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">schedule</span> <span class="ow">in</span> <span class="n">CleaningSchedule</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"id"</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="n">schedule</span><span class="o">.</span><span class="n">employee</span><span class="p">,</span>
+        <span class="n">schedule</span><span class="o">.</span><span class="n">floor</span><span class="p">,</span>
+        <span class="n">schedule</span><span class="o">.</span><span class="n">get_weekday_display</span><span class="p">(),</span>
+        <span class="n">schedule</span><span class="o">.</span><span class="n">valid_from</span><span class="p">,</span>
+        <span class="n">schedule</span><span class="o">.</span><span class="n">valid_to</span>
+    <span class="p">)</span>
+</code></pre></div>
+<p>Метод <code>get_weekday_display()</code> возвращает название дня
+недели вместо числового значения поля <code>weekday</code>.</p>
+<p>Дополнительно проверена связь «многие ко многим»
+между сотрудниками и этажами:</p>
+<div class="highlight"><pre><span></span><code><span class="n">employee3</span><span class="o">.</span><span class="n">floors</span><span class="o">.</span><span class="n">all</span><span class="p">()</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">)</span>
+<span class="n">floor2</span><span class="o">.</span><span class="n">employees</span><span class="o">.</span><span class="n">all</span><span class="p">()</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"id"</span><span class="p">)</span>
+</code></pre></div>
+<p>В результате первой выборки получены первый и третий
+этажи, закреплённые за Сидоровой Еленой.</p>
+<p>Вторая выборка содержит Петрову Наталью и Морозову Татьяну,
+поскольку она учитывает всю историю назначений,
+в том числе завершённые графики.</p>
+<p>Метод <code>distinct()</code> исключает повторное появление объектов,
+если одному сотруднику соответствует несколько назначений
+на одном этаже.</p>
+<p><img alt="Проверка графиков уборки и связей между сотрудниками и этажами" src="../img/hotel/image-9.png" /></p>
+<h3 id="54">5.4. Проверка заполнения базы данных</h3>
+<p>После создания тестовых записей выполнена проверка
+количества объектов каждой модели:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">model</span> <span class="ow">in</span> <span class="p">[</span>
+    <span class="n">RoomType</span><span class="p">,</span>
+    <span class="n">Floor</span><span class="p">,</span>
+    <span class="n">Room</span><span class="p">,</span>
+    <span class="n">Client</span><span class="p">,</span>
+    <span class="n">Stay</span><span class="p">,</span>
+    <span class="n">Employee</span><span class="p">,</span>
+    <span class="n">CleaningSchedule</span>
+<span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="vm">__name__</span><span class="p">,</span> <span class="n">model</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">count</span><span class="p">())</span>
+</code></pre></div>
+<p>Полученный результат:</p>
+<table>
+<thead>
+<tr>
+<th>Модель</th>
+<th style="text-align: right;">Количество записей</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RoomType</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Floor</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Room</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Client</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Stay</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>Employee</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>CleaningSchedule</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td><strong>Всего</strong></td>
+<td style="text-align: right;"><strong>38</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Проверка количества записей в базе данных" src="../img/hotel/image-10.png" /></p>
+<h2 id="6-rest-api">6. Реализация REST API</h2>
+<p>Серверная часть приложения реализована средствами Django REST
+Framework. API предоставляет доступ к данным гостиницы,
+поддерживает операции создания, получения, обновления
+и удаления записей, а также проверяет входные данные
+с учётом ограничений предметной области.</p>
+<h3 id="61">6.1. Сериализаторы</h3>
+<p>Для преобразования объектов Django ORM в формат JSON
+и обработки входных данных в файле <code>hotel_app/serializers.py</code>
+определены сериализаторы на основе класса <code>ModelSerializer</code>.</p>
+<p>Каждой модели базы данных соответствует отдельный сериализатор.</p>
+<table>
+<thead>
+<tr>
+<th>Сериализатор</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RoomTypeSerializer</code></td>
+<td>Типы номеров</td>
+</tr>
+<tr>
+<td><code>FloorSerializer</code></td>
+<td>Этажи гостиницы</td>
+</tr>
+<tr>
+<td><code>RoomSerializer</code></td>
+<td>Номера гостиницы</td>
+</tr>
+<tr>
+<td><code>ClientSerializer</code></td>
+<td>Сведения о клиентах</td>
+</tr>
+<tr>
+<td><code>StaySerializer</code></td>
+<td>Периоды проживания</td>
+</tr>
+<tr>
+<td><code>EmployeeSerializer</code></td>
+<td>Сведения о сотрудниках</td>
+</tr>
+<tr>
+<td><code>CleaningScheduleSerializer</code></td>
+<td>Графики уборки</td>
+</tr>
+</tbody>
+</table>
+<p>Например, сериализатор модели <code>Room</code> имеет следующую структуру:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">RoomSerializer</span><span class="p">(</span><span class="n">serializers</span><span class="o">.</span><span class="n">ModelSerializer</span><span class="p">):</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Meta</span><span class="p">:</span>
+        <span class="n">model</span> <span class="o">=</span> <span class="n">Room</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="s2">"id"</span><span class="p">,</span> <span class="s2">"number"</span><span class="p">,</span> <span class="s2">"floor"</span><span class="p">,</span> <span class="s2">"room_type"</span><span class="p">,</span> <span class="s2">"phone"</span>
+        <span class="p">)</span>
+</code></pre></div>
+<p>Класс <code>Meta</code> определяет модель и набор полей, доступных
+через API. Связанные объекты <code>floor</code> и <code>room_type</code>
+представлены первичными ключами, что позволяет указывать
+существующий этаж и тип номера при создании или обновлении
+записи.</p>
+<h4 id="_1">Проверка входных данных</h4>
+<p>Помимо стандартной проверки типов и обязательных полей,
+сериализаторы содержат дополнительные правила валидации.</p>
+<p>В модели типа номера проверяются вместимость
+и стоимость проживания:</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">validate_capacity</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="mi">1</span> <span class="o">&lt;=</span> <span class="n">value</span> <span class="o">&lt;=</span> <span class="mi">3</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">(</span>
+            <span class="s2">"Вместимость номера должна быть от 1 до 3."</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">value</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">validate_price_per_day</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">value</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">(</span>
+            <span class="s2">"Стоимость проживания должна быть положительной."</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">value</span>
+</code></pre></div>
+<p>Для проверки отдельных полей используются методы
+<code>validate_&lt;field_name&gt;()</code>. Если ограничение нарушено,
+сериализатор возвращает сообщение об ошибке.</p>
+<p>В случаях, когда необходимо учитывать несколько полей
+или связанные записи, применяется метод <code>validate()</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Сериализатор</th>
+<th>Проверяемые ограничения</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RoomTypeSerializer</code></td>
+<td>Допустимая вместимость и положительная стоимость</td>
+</tr>
+<tr>
+<td><code>EmployeeSerializer</code></td>
+<td>Корректность дат приёма и увольнения</td>
+</tr>
+<tr>
+<td><code>StaySerializer</code></td>
+<td>Корректность дат, отсутствие пересекающихся периодов проживания клиента и соблюдение вместимости номера</td>
+</tr>
+<tr>
+<td><code>CleaningScheduleSerializer</code></td>
+<td>Корректность периода действия графика и его соответствие периоду работы сотрудника</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_2">Проверка периодов проживания</h4>
+<p>Особое внимание уделено сериализатору <code>StaySerializer</code>,
+поскольку при размещении клиента необходимо учитывать
+не только даты заселения и выселения, но и другие записи
+о проживании.</p>
+<p>Сначала формируется выборка пересекающихся периодов:</p>
+<div class="highlight"><pre><span></span><code><span class="n">overlapping</span> <span class="o">=</span> <span class="n">Stay</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">Q</span><span class="p">(</span><span class="n">check_out__isnull</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="o">|</span> <span class="n">Q</span><span class="p">(</span><span class="n">check_out__gt</span><span class="o">=</span><span class="n">check_in</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="k">if</span> <span class="n">check_out</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">overlapping</span> <span class="o">=</span> <span class="n">overlapping</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+        <span class="n">check_in__lt</span><span class="o">=</span><span class="n">check_out</span>
+    <span class="p">)</span>
+</code></pre></div>
+<p>Дата выселения не включается в период проживания.
+Благодаря этому новый клиент может заселиться
+в день выселения предыдущего.</p>
+<p>Если дата выселения отсутствует, период проживания
+рассматривается как незавершённый.</p>
+<p>При редактировании записи она исключается из выборки,
+чтобы не возникало пересечения с собственным периодом:</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">instance</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">overlapping</span> <span class="o">=</span> <span class="n">overlapping</span><span class="o">.</span><span class="n">exclude</span><span class="p">(</span>
+        <span class="n">pk</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">instance</span><span class="o">.</span><span class="n">pk</span>
+    <span class="p">)</span>
+</code></pre></div>
+<p>Затем проверяется, не проживает ли клиент в гостинице
+в указанный период:</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span> <span class="n">overlapping</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">client</span><span class="o">=</span><span class="n">client</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+    <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">({</span>
+        <span class="s2">"client"</span><span class="p">:</span>
+            <span class="s2">"Клиент уже проживает в гостинице в указанный период."</span>
+    <span class="p">})</span>
+</code></pre></div>
+<h4 id="_3">Проверка вместимости номера</h4>
+<p>Для определения количества одновременно проживающих
+клиентов используется алгоритм обработки событий.</p>
+<p>Каждое заселение увеличивает количество проживающих
+на единицу, а выселение уменьшает его.</p>
+<div class="highlight"><pre><span></span><code><span class="n">events</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+
+<span class="n">events</span><span class="p">[</span><span class="n">check_in</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+
+<span class="k">if</span> <span class="n">check_out</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="n">events</span><span class="p">[</span><span class="n">check_out</span><span class="p">]</span> <span class="o">-=</span> <span class="mi">1</span>
+
+<span class="k">for</span> <span class="n">stay</span> <span class="ow">in</span> <span class="n">overlapping</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">room</span><span class="o">=</span><span class="n">room</span><span class="p">):</span>
+    <span class="n">start</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">stay</span><span class="o">.</span><span class="n">check_in</span><span class="p">,</span> <span class="n">check_in</span><span class="p">)</span>
+
+    <span class="n">events</span><span class="p">[</span><span class="n">start</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+
+    <span class="n">end</span> <span class="o">=</span> <span class="n">stay</span><span class="o">.</span><span class="n">check_out</span>
+
+    <span class="k">if</span> <span class="n">check_out</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">end</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">end</span><span class="p">,</span> <span class="n">check_out</span><span class="p">)</span> <span class="k">if</span> <span class="n">end</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">check_out</span>
+
+    <span class="k">if</span> <span class="n">end</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">events</span><span class="p">[</span><span class="n">end</span><span class="p">]</span> <span class="o">-=</span> <span class="mi">1</span>
+</code></pre></div>
+<p>Пересекающиеся периоды ограничиваются интервалом,
+который проверяется в текущем запросе.</p>
+<p>После формирования событий они обрабатываются
+в хронологическом порядке:</p>
+<div class="highlight"><pre><span></span><code><span class="n">occupied</span> <span class="o">=</span> <span class="mi">0</span>
+
+<span class="k">for</span> <span class="n">event_date</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">events</span><span class="p">):</span>
+    <span class="n">occupied</span> <span class="o">+=</span> <span class="n">events</span><span class="p">[</span><span class="n">event_date</span><span class="p">]</span>
+
+    <span class="k">if</span> <span class="n">occupied</span> <span class="o">&gt;</span> <span class="n">room</span><span class="o">.</span><span class="n">room_type</span><span class="o">.</span><span class="n">capacity</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">({</span>
+            <span class="s2">"room"</span><span class="p">:</span>
+                <span class="s2">"Превышена допустимая вместимость номера."</span>
+        <span class="p">})</span>
+</code></pre></div>
+<p>В отличие от простого подсчёта пересекающихся записей,
+данный подход позволяет определить фактическое количество
+клиентов, проживающих в номере одновременно.</p>
+<h4 id="_4">Проверка графиков уборки</h4>
+<p>При создании или изменении графика уборки сериализатор
+учитывает период работы сотрудника.</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span> <span class="n">valid_from</span> <span class="o">&lt;</span> <span class="n">employee</span><span class="o">.</span><span class="n">hire_date</span><span class="p">:</span>
+    <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">({</span>
+        <span class="s2">"valid_from"</span><span class="p">:</span>
+            <span class="s2">"График не может начинаться до приёма на работу."</span>
+    <span class="p">})</span>
+
+<span class="k">if</span> <span class="n">employee</span><span class="o">.</span><span class="n">dismissal_date</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">valid_from</span> <span class="o">&gt;</span> <span class="n">employee</span><span class="o">.</span><span class="n">dismissal_date</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">({</span>
+            <span class="s2">"valid_from"</span><span class="p">:</span>
+                <span class="s2">"Сотрудник уже уволен."</span>
+        <span class="p">})</span>
+
+    <span class="k">if</span> <span class="n">valid_to</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">valid_to</span> <span class="o">&gt;</span> <span class="n">employee</span><span class="o">.</span><span class="n">dismissal_date</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">serializers</span><span class="o">.</span><span class="n">ValidationError</span><span class="p">({</span>
+            <span class="s2">"valid_to"</span><span class="p">:</span>
+                <span class="s2">"График не может действовать после увольнения."</span>
+        <span class="p">})</span>
+</code></pre></div>
+<p>Таким образом, при обработке записи о графике учитывается
+не только корректность его дат, но и сведения
+о связанном сотруднике.</p>
+<h3 id="62">6.2. Представления</h3>
+<p>Обработка HTTP-запросов выполняется в файле
+<code>hotel_app/views.py</code>.</p>
+<p>Для каждой модели определён класс на основе <code>ModelViewSet</code>,
+который предоставляет стандартные операции CRUD
+без необходимости отдельно реализовывать обработчики
+для каждого HTTP-метода.</p>
+<table>
+<thead>
+<tr>
+<th>Метод HTTP</th>
+<th>Действие ViewSet</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>list()</code></td>
+<td>Получение списка объектов</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>retrieve()</code></td>
+<td>Получение отдельного объекта</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>create()</code></td>
+<td>Создание объекта</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td><code>update()</code></td>
+<td>Полное обновление</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>partial_update()</code></td>
+<td>Частичное обновление</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>destroy()</code></td>
+<td>Удаление объекта</td>
+</tr>
+</tbody>
+</table>
+<p>Общие настройки представлений вынесены в класс <code>BaseViewSet</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">BaseViewSet</span><span class="p">(</span><span class="n">viewsets</span><span class="o">.</span><span class="n">ModelViewSet</span><span class="p">):</span>
+    <span class="n">permission_classes</span> <span class="o">=</span> <span class="p">[</span><span class="n">IsAuthenticated</span><span class="p">]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">destroy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">request</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">return</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">destroy</span><span class="p">(</span><span class="n">request</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="k">except</span> <span class="n">ProtectedError</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">Response</span><span class="p">(</span>
+                <span class="p">{</span>
+                    <span class="s2">"detail"</span><span class="p">:</span>
+                        <span class="s2">"Удаление невозможно: объект связан с другими записями."</span>
+                <span class="p">},</span>
+                <span class="n">status</span><span class="o">=</span><span class="n">status</span><span class="o">.</span><span class="n">HTTP_409_CONFLICT</span>
+            <span class="p">)</span>
+</code></pre></div>
+<p>Параметр <code>permission_classes</code> ограничивает доступ
+к операциям над данными гостиницы аутентифицированными
+пользователями.</p>
+<p>Кроме того, в базовом классе предусмотрена обработка
+исключения <code>ProtectedError</code>. Оно возникает при попытке
+удалить объект, на который ссылаются другие записи
+через защищённые внешние ключи.</p>
+<p>Вместо необработанной ошибки сервера API возвращает
+статус <code>409 Conflict</code> с пояснением причины отказа.</p>
+<p>Остальные представления наследуются от <code>BaseViewSet</code>.
+Например, для работы с номерами используется следующий класс:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">RoomViewSet</span><span class="p">(</span><span class="n">BaseViewSet</span><span class="p">):</span>
+    <span class="n">queryset</span> <span class="o">=</span> <span class="n">Room</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">)</span>
+    <span class="n">serializer_class</span> <span class="o">=</span> <span class="n">RoomSerializer</span>
+</code></pre></div>
+<p>Атрибут <code>queryset</code> определяет доступный набор объектов
+и порядок их отображения, а <code>serializer_class</code> указывает
+сериализатор, используемый при чтении и обработке данных.</p>
+<p>Для получения подробной информации об этажах и клиентах
+предусмотрен выбор сериализатора в зависимости
+от выполняемого действия.</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">FloorViewSet</span><span class="p">(</span><span class="n">BaseViewSet</span><span class="p">):</span>
+    <span class="n">queryset</span> <span class="o">=</span> <span class="n">Floor</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">)</span>
+    <span class="n">serializer_class</span> <span class="o">=</span> <span class="n">FloorSerializer</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_serializer_class</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"retrieve"</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">FloorDetailSerializer</span>
+
+        <span class="k">return</span> <span class="n">FloorSerializer</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_queryset</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">queryset</span> <span class="o">=</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">get_queryset</span><span class="p">()</span>
+
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="s2">"retrieve"</span><span class="p">:</span>
+            <span class="n">queryset</span> <span class="o">=</span> <span class="n">queryset</span><span class="o">.</span><span class="n">prefetch_related</span><span class="p">(</span><span class="s2">"rooms"</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">queryset</span>
+</code></pre></div>
+<p>При запросе списка этажей возвращаются основные сведения,
+а при обращении к отдельному этажу дополнительно
+выводится информация о расположенных на нём номерах.</p>
+<p>Метод <code>prefetch_related()</code> позволяет предварительно
+загрузить связанные объекты.</p>
+<h3 id="63">6.3. Маршрутизация</h3>
+<p>Для формирования маршрутов REST API используется
+<code>DefaultRouter</code> из Django REST Framework.</p>
+<p>В файле <code>hotel_app/urls.py</code> зарегистрированы представления
+всех семи моделей:</p>
+<div class="highlight"><pre><span></span><code><span class="n">router</span> <span class="o">=</span> <span class="n">DefaultRouter</span><span class="p">()</span>
+
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"room-types"</span><span class="p">,</span> <span class="n">RoomTypeViewSet</span><span class="p">)</span>
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"floors"</span><span class="p">,</span> <span class="n">FloorViewSet</span><span class="p">)</span>
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"rooms"</span><span class="p">,</span> <span class="n">RoomViewSet</span><span class="p">)</span>
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"clients"</span><span class="p">,</span> <span class="n">ClientViewSet</span><span class="p">)</span>
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"stays"</span><span class="p">,</span> <span class="n">StayViewSet</span><span class="p">)</span>
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"employees"</span><span class="p">,</span> <span class="n">EmployeeViewSet</span><span class="p">)</span>
+<span class="n">router</span><span class="o">.</span><span class="n">register</span><span class="p">(</span><span class="s2">"cleaning-schedules"</span><span class="p">,</span> <span class="n">CleaningScheduleViewSet</span><span class="p">)</span>
+
+<span class="n">urlpatterns</span> <span class="o">=</span> <span class="n">router</span><span class="o">.</span><span class="n">urls</span>
+</code></pre></div>
+<p>Маршрутизатор автоматически формирует адреса для работы
+со списками и отдельными объектами.</p>
+<p>Подключение маршрутов приложения выполняется
+в файле <code>hotel_project/urls.py</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">urlpatterns</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="n">path</span><span class="p">(</span><span class="s2">"admin/"</span><span class="p">,</span> <span class="n">admin</span><span class="o">.</span><span class="n">site</span><span class="o">.</span><span class="n">urls</span><span class="p">),</span>
+    <span class="n">path</span><span class="p">(</span><span class="s2">"api/"</span><span class="p">,</span> <span class="n">include</span><span class="p">(</span><span class="s2">"hotel_app.urls"</span><span class="p">)),</span>
+    <span class="n">path</span><span class="p">(</span><span class="s2">"api-auth/"</span><span class="p">,</span> <span class="n">include</span><span class="p">(</span><span class="s2">"rest_framework.urls"</span><span class="p">)),</span>
+<span class="p">]</span>
+</code></pre></div>
+<p>Путь <code>/api/</code> объединяет ресурсы приложения, а <code>/api-auth/</code>
+предоставляет возможность входа и выхода из системы
+через интерфейс Browsable API.</p>
+<table>
+<thead>
+<tr>
+<th>Ресурс</th>
+<th>Список объектов</th>
+<th>Отдельный объект</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Типы номеров</td>
+<td><code>/api/room-types/</code></td>
+<td><code>/api/room-types/{id}/</code></td>
+</tr>
+<tr>
+<td>Этажи</td>
+<td><code>/api/floors/</code></td>
+<td><code>/api/floors/{id}/</code></td>
+</tr>
+<tr>
+<td>Номера</td>
+<td><code>/api/rooms/</code></td>
+<td><code>/api/rooms/{id}/</code></td>
+</tr>
+<tr>
+<td>Клиенты</td>
+<td><code>/api/clients/</code></td>
+<td><code>/api/clients/{id}/</code></td>
+</tr>
+<tr>
+<td>Проживания</td>
+<td><code>/api/stays/</code></td>
+<td><code>/api/stays/{id}/</code></td>
+</tr>
+<tr>
+<td>Сотрудники</td>
+<td><code>/api/employees/</code></td>
+<td><code>/api/employees/{id}/</code></td>
+</tr>
+<tr>
+<td>Графики уборки</td>
+<td><code>/api/cleaning-schedules/</code></td>
+<td><code>/api/cleaning-schedules/{id}/</code></td>
+</tr>
+</tbody>
+</table>
+<p>После запуска приложения выполнен запрос <code>GET /api/</code>.
+Сформированная маршрутизатором корневая страница API
+содержит ссылки на все зарегистрированные ресурсы.</p>
+<p><img alt="Корневая страница REST API" src="../img/hotel/image-11.png" /></p>
+<h3 id="64-crud-">6.4. Проверка CRUD-эндпоинтов</h3>
+<p>Работоспособность API проверена через встроенный интерфейс
+Django REST Framework и тестовый клиент <code>APIClient</code>.</p>
+<p>Для проверки операций изменения и удаления данных
+использовались временные записи клиентов, чтобы сохранить
+исходный набор данных гостиницы.</p>
+<h4 id="get">Получение списка объектов — GET</h4>
+<p>Для получения списка номеров выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/rooms/</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>200 OK</code> и сведения обо всех номерах
+гостиницы. Каждый объект содержит идентификатор,
+номер комнаты, идентификаторы этажа и типа номера,
+а также внутренний телефон.</p>
+<p><img alt="Получение списка номеров гостиницы" src="../img/hotel/image-12.png" /></p>
+<h4 id="post">Создание объекта — POST</h4>
+<p>Для проверки добавления клиента выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">POST /api/clients/</span>
+</code></pre></div>
+<p>Тело запроса:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"passport_number"</span><span class="p">:</span><span class="w"> </span><span class="s2">"P123456"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"last_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Нгуен"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"first_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Нам"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"patronymic"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"city"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ha Noi"</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>После проверки входных данных сервер создал новую запись
+и вернул статус <code>201 Created</code>.</p>
+<p>Клиенту был присвоен идентификатор <code>11</code>, который использовался
+для дальнейшего обращения к созданному объекту.</p>
+<p><img alt="Создание нового клиента" src="../img/hotel/image-13.png" /></p>
+<p>При выполнении запроса <code>GET /api/clients/11/</code>
+сервер вернул сведения о созданном клиенте.
+Поле <code>rooms</code> содержало пустой список, поскольку для клиента
+ещё не были зарегистрированы периоды проживания.</p>
+<h4 id="put">Полное обновление объекта — PUT</h4>
+<p>Для изменения сведений о созданном клиенте выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">PUT /api/clients/11/</span>
+</code></pre></div>
+<p>В теле запроса переданы все редактируемые поля:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"passport_number"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1234567896"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"last_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Нгуен"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"first_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Нам"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"patronymic"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"city"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Санкт-Петербург"</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>В результате город проживания изменён с Ханоя
+на Санкт-Петербург. Идентификатор клиента
+и остальные сведения сохранены.</p>
+<p>Сервер вернул статус <code>200 OK</code>.</p>
+<p><img alt="Обновление сведений о клиенте" src="../img/hotel/image-14.png" /></p>
+<h4 id="delete">Удаление объекта — DELETE</h4>
+<p>После завершения проверки созданная запись удалена
+следующим запросом:</p>
+<div class="highlight"><pre><span></span><code><span class="err">DELETE /api/clients/11/</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>204 No Content</code>,
+свидетельствующий об успешном выполнении операции
+без возвращения тела ответа.</p>
+<p><img alt="Удаление клиента" src="../img/hotel/image-15.png" /></p>
+<p>Для дополнительной проверки выполнен повторный запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/clients/11/</span>
+</code></pre></div>
+<p>Поскольку запись больше не существует,
+сервер вернул статус <code>404 Not Found</code>.</p>
+<p><img alt="Проверка отсутствия удалённого клиента" src="../img/hotel/image-16.png" /></p>
+<h4 id="patch">Частичное обновление объекта — PATCH</h4>
+<p>В отличие от метода PUT, частичное обновление позволяет
+передавать только изменяемые поля.</p>
+<p>Для проверки создан временный клиент Орлов Александр
+Викторович с идентификатором <code>12</code>.</p>
+<p>Запрос выполнен средствами тестового клиента DRF:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">rest_framework.test</span><span class="w"> </span><span class="kn">import</span> <span class="n">APIClient</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">django.contrib.auth</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_user_model</span>
+
+<span class="n">api</span> <span class="o">=</span> <span class="n">APIClient</span><span class="p">(</span><span class="n">HTTP_HOST</span><span class="o">=</span><span class="s2">"localhost"</span><span class="p">)</span>
+<span class="n">user</span> <span class="o">=</span> <span class="n">get_user_model</span><span class="p">()</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">username</span><span class="o">=</span><span class="s2">"admin"</span><span class="p">)</span>
+<span class="n">api</span><span class="o">.</span><span class="n">force_authenticate</span><span class="p">(</span><span class="n">user</span><span class="o">=</span><span class="n">user</span><span class="p">)</span>
+</code></pre></div>
+<p>Метод <code>force_authenticate()</code> применяется только
+для тестирования представлений и позволяет выполнить
+запрос от имени указанного пользователя.</p>
+<div class="highlight"><pre><span></span><code><span class="n">response</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">patch</span><span class="p">(</span>
+    <span class="s2">"/api/clients/10/"</span><span class="p">,</span>
+    <span class="p">{</span><span class="s2">"city"</span><span class="p">:</span> <span class="s2">"Казань"</span><span class="p">},</span>
+    <span class="nb">format</span><span class="o">=</span><span class="s2">"json"</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">status_code</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">json</span><span class="p">())</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>200 OK</code>.
+Город проживания клиента изменён с Москвы на Казань,
+при этом остальные поля сохранили прежние значения.</p>
+<p><img alt="Частичное обновление сведений о клиенте" src="../img/hotel/image-21.png" /></p>
+<p>После завершения проверки временный клиент удалён.</p>
+<h4 id="_5">Проверка защиты связанных данных</h4>
+<p>Для проверки ограничений удаления выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">DELETE /api/floors/1/</span>
+</code></pre></div>
+<p>Первый этаж связан с номерами 101 и 102,
+а также с графиками уборки.</p>
+<p>Поскольку внешние ключи используют параметр
+<code>on_delete=models.PROTECT</code>, удаление этажа было отклонено.</p>
+<p>Сервер вернул статус <code>409 Conflict</code>
+и сообщение о наличии связанных записей.</p>
+<p><img alt="Проверка защиты связанных объектов от удаления" src="../img/hotel/image-18.png" /></p>
+<p>Последующий GET-запрос подтвердил, что этаж
+и связанные с ним номера остались в базе данных.</p>
+<h4 id="_6">Проверка валидации входных данных</h4>
+<p>Для проверки вместимости номера выполнена попытка
+разместить третьего клиента в двухместном номере 102.</p>
+<div class="highlight"><pre><span></span><code><span class="err">POST /api/stays/</span>
+</code></pre></div>
+<p>Тело запроса:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"client"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"room"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"check_in"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-12-11"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"check_out"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-12-12"</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>В указанный период в номере уже проживают два клиента.
+Добавление ещё одного привело бы к превышению
+допустимой вместимости.</p>
+<p>Метод <code>validate()</code> сериализатора <code>StaySerializer</code>
+обнаружил нарушение и отклонил запрос.</p>
+<p>Сервер вернул статус <code>400 Bad Request</code>.</p>
+<p><img alt="Проверка ограничения вместимости номера" src="../img/hotel/image-20.png" /></p>
+<p>Некорректная запись не была добавлена в базу данных.</p>
+<h4 id="api">Проверка доступности ресурсов API</h4>
+<p>После завершения операций CRUD временные записи удалены,
+а паспортные номера исходных клиентов приведены
+к числовому формату.</p>
+<p>Для проверки всех ресурсов использован тестовый клиент DRF:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">endpoint</span> <span class="ow">in</span> <span class="p">[</span>
+    <span class="s2">"room-types"</span><span class="p">,</span> <span class="s2">"floors"</span><span class="p">,</span> <span class="s2">"rooms"</span><span class="p">,</span> <span class="s2">"clients"</span><span class="p">,</span>
+    <span class="s2">"stays"</span><span class="p">,</span> <span class="s2">"employees"</span><span class="p">,</span> <span class="s2">"cleaning-schedules"</span>
+<span class="p">]:</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="sa">f</span><span class="s2">"/api/</span><span class="si">{</span><span class="n">endpoint</span><span class="si">}</span><span class="s2">/"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="n">endpoint</span><span class="p">,</span>
+        <span class="n">response</span><span class="o">.</span><span class="n">status_code</span><span class="p">,</span>
+        <span class="nb">len</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">json</span><span class="p">())</span>
+    <span class="p">)</span>
+</code></pre></div>
+<p>Получены следующие результаты:</p>
+<table>
+<thead>
+<tr>
+<th>Ресурс</th>
+<th>Статус HTTP</th>
+<th style="text-align: right;">Количество объектов</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>room-types</td>
+<td>200 OK</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>floors</td>
+<td>200 OK</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>rooms</td>
+<td>200 OK</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>clients</td>
+<td>200 OK</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>stays</td>
+<td>200 OK</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>employees</td>
+<td>200 OK</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>cleaning-schedules</td>
+<td>200 OK</td>
+<td style="text-align: right;">8</td>
+</tr>
+</tbody>
+</table>
+<p>Все семь запросов выполнены успешно.
+Количество записей в каждой модели соответствует
+исходному набору данных.</p>
+<h3 id="65">6.5. Вложенная сериализация</h3>
+<p>Для получения информации из нескольких связанных моделей
+в рамках одного HTTP-запроса реализованы вложенные
+сериализаторы.</p>
+<p>В отличие от стандартного представления внешних ключей
+в виде идентификаторов, вложенная сериализация позволяет
+возвращать сведения о связанных объектах непосредственно
+в структуре ответа.</p>
+<h4 id="one-to-many">Связь «один ко многим» (One-to-Many)</h4>
+<p>Связь между этажами и номерами реализована через
+внешний ключ <code>floor</code> модели <code>Room</code> с параметром
+<code>related_name="rooms"</code>.</p>
+<p>Для вывода номеров, расположенных на определённом этаже,
+создан следующий сериализатор:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">FloorDetailSerializer</span><span class="p">(</span><span class="n">FloorSerializer</span><span class="p">):</span>
+    <span class="n">rooms</span> <span class="o">=</span> <span class="n">RoomSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="k">class</span><span class="w"> </span><span class="nc">Meta</span><span class="p">(</span><span class="n">FloorSerializer</span><span class="o">.</span><span class="n">Meta</span><span class="p">):</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="n">FloorSerializer</span><span class="o">.</span><span class="n">Meta</span><span class="o">.</span><span class="n">fields</span> <span class="o">+</span> <span class="p">(</span><span class="s2">"rooms"</span><span class="p">,)</span>
+</code></pre></div>
+<p>Параметр <code>many=True</code> указывает, что одному этажу
+может соответствовать несколько номеров.</p>
+<p>Параметр <code>read_only=True</code> исключает изменение связанных
+номеров непосредственно через сериализатор этажа.</p>
+<p>Для проверки выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/floors/1/</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>200 OK</code>.
+Помимо идентификатора и номера этажа, ответ содержит
+массив <code>rooms</code> со сведениями о номерах 101 и 102.</p>
+<p><img alt="Получение этажа и связанных номеров" src="../img/hotel/image-17.png" /></p>
+<h4 id="many-to-many">Связь «многие ко многим» (Many-to-Many)</h4>
+<p>Клиенты и номера связаны отношением «многие ко многим»
+через промежуточную модель <code>Stay</code>.</p>
+<p>Такая структура позволяет хранить историю проживания,
+поскольку один клиент может посещать разные номера,
+а в одном номере в разные периоды могут проживать
+разные клиенты.</p>
+<p>Для получения связанных номеров реализован
+<code>ClientDetailSerializer</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ClientDetailSerializer</span><span class="p">(</span><span class="n">ClientSerializer</span><span class="p">):</span>
+    <span class="n">rooms</span> <span class="o">=</span> <span class="n">serializers</span><span class="o">.</span><span class="n">SerializerMethodField</span><span class="p">()</span>
+
+    <span class="k">class</span><span class="w"> </span><span class="nc">Meta</span><span class="p">(</span><span class="n">ClientSerializer</span><span class="o">.</span><span class="n">Meta</span><span class="p">):</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="n">ClientSerializer</span><span class="o">.</span><span class="n">Meta</span><span class="o">.</span><span class="n">fields</span> <span class="o">+</span> <span class="p">(</span><span class="s2">"rooms"</span><span class="p">,)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_rooms</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">obj</span><span class="p">):</span>
+        <span class="n">rooms</span> <span class="o">=</span> <span class="n">obj</span><span class="o">.</span><span class="n">rooms</span><span class="o">.</span><span class="n">all</span><span class="p">()</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">RoomSerializer</span><span class="p">(</span>
+            <span class="n">rooms</span><span class="p">,</span>
+            <span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+            <span class="n">context</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">context</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">data</span>
+</code></pre></div>
+<p>В данном случае используется <code>SerializerMethodField</code>,
+поскольку при формировании списка необходимо
+исключать повторяющиеся номера.</p>
+<p>Метод <code>distinct()</code> предотвращает повторное появление номера
+в ответе, если клиент проживал в нём несколько раз,
+а <code>order_by("number")</code> определяет порядок отображения.</p>
+<p>Для проверки выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/clients/1/</span>
+</code></pre></div>
+<p>В результате получены сведения об Иванове Алексее Сергеевиче
+и двух номерах, в которых он проживал.</p>
+<p>Связанные объекты представлены полными наборами полей
+сериализатора <code>RoomSerializer</code>, а не только идентификаторами.</p>
+<p><img alt="Получение клиента и связанных номеров" src="../img/hotel/image-18.png" /></p>
+<h2 id="7-">7. Реализация бизнес-запросов</h2>
+<p>Для выполнения специализированных запросов гостиницы
+создан отдельный файл <code>hotel_app/report_views.py</code>.</p>
+<p>Запросы реализованы на основе класса <code>APIView</code>.
+Для фильтрации и обработки данных используется Django ORM,
+а для проверки входных параметров — сериализаторы DRF.</p>
+<h3 id="71">7.1. Клиенты, проживавшие в заданном номере</h3>
+<p>Запрос возвращает список клиентов, проживавших
+в указанном номере за определённый период.</p>
+<p>При фильтрации учитывается пересечение периодов проживания,
+а метод <code>distinct()</code> исключает повторяющихся клиентов.</p>
+<div class="highlight"><pre><span></span><code><span class="n">clients</span> <span class="o">=</span> <span class="n">Client</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">Q</span><span class="p">(</span><span class="n">stays__check_out__isnull</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="o">|</span> <span class="n">Q</span><span class="p">(</span><span class="n">stays__check_out__gt</span><span class="o">=</span><span class="n">data</span><span class="p">[</span><span class="s2">"date_from"</span><span class="p">]),</span>
+    <span class="n">stays__room</span><span class="o">=</span><span class="n">room</span><span class="p">,</span>
+    <span class="n">stays__check_in__lte</span><span class="o">=</span><span class="n">data</span><span class="p">[</span><span class="s2">"date_to"</span><span class="p">]</span>
+<span class="p">)</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"id"</span><span class="p">)</span>
+</code></pre></div>
+<p>Для проверки выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/room-clients/?room=201&amp;date_from=2026-12-08&amp;date_to=2026-12-10</span>
+</code></pre></div>
+<p>В результате получены сведения о трёх клиентах,
+проживавших в номере 201 в заданный период.</p>
+<p><img alt="Получение клиентов заданного номера" src="../img/hotel/image-22.png" /></p>
+<p>При указании некорректного периода сервер возвращает
+статус <code>400 Bad Request</code>.</p>
+<p><img alt="Проверка корректности периода" src="../img/hotel/image-23.png" /></p>
+<h3 id="72">7.2. Количество клиентов из заданного города</h3>
+<p>Для поиска клиентов используется фильтрация по городу
+без учёта регистра символов. Учитываются только клиенты,
+имеющие записи о проживании.</p>
+<div class="highlight"><pre><span></span><code><span class="n">clients</span> <span class="o">=</span> <span class="n">Client</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">city__iexact</span><span class="o">=</span><span class="n">city</span><span class="p">,</span>
+    <span class="n">stays__isnull</span><span class="o">=</span><span class="kc">False</span>
+<span class="p">)</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"id"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/clients-by-city/?city=Москва</span>
+</code></pre></div>
+<p>В результате найдены два клиента из Москвы:
+Иванов Алексей и Кузнецова Мария.</p>
+<p><img alt="Получение клиентов из заданного города" src="../img/hotel/image-24.png" /></p>
+<h3 id="73">7.3. Сотрудники, убирающие номер клиента</h3>
+<p>Для определения ответственных за уборку сотрудников
+используются сведения о проживании клиента,
+этаже номера и графике уборки.</p>
+<div class="highlight"><pre><span></span><code><span class="n">schedules</span> <span class="o">=</span> <span class="n">CleaningSchedule</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">Q</span><span class="p">(</span><span class="n">valid_to__isnull</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="o">|</span> <span class="n">Q</span><span class="p">(</span><span class="n">valid_to__gte</span><span class="o">=</span><span class="n">start</span><span class="p">),</span>
+    <span class="n">floor</span><span class="o">=</span><span class="n">stay</span><span class="o">.</span><span class="n">room</span><span class="o">.</span><span class="n">floor</span><span class="p">,</span>
+    <span class="n">weekday</span><span class="o">=</span><span class="n">weekday</span><span class="p">,</span>
+    <span class="n">valid_from__lte</span><span class="o">=</span><span class="n">end</span>
+<span class="p">)</span><span class="o">.</span><span class="n">select_related</span><span class="p">(</span><span class="s2">"employee"</span><span class="p">)</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"id"</span><span class="p">)</span>
+</code></pre></div>
+<p>При обработке графика учитываются даты приёма
+сотрудника на работу и увольнения.</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/cleaners/?client_id=3&amp;weekday=4&amp;date_from=2026-12-08&amp;date_to=2026-12-10</span>
+</code></pre></div>
+<p>Согласно графику, за уборку номера 201,
+в котором проживала Смирнова Анна,
+10 декабря отвечала Петрова Наталья Викторовна.</p>
+<p><img alt="Определение сотрудника, убирающего номер клиента" src="../img/hotel/image-25.png" /></p>
+<h3 id="74">7.4. Количество свободных номеров</h3>
+<p>Для определения свободных номеров сначала формируется
+список номеров, занятых на указанную дату.</p>
+<div class="highlight"><pre><span></span><code><span class="n">occupied_room_ids</span> <span class="o">=</span> <span class="n">Stay</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">Q</span><span class="p">(</span><span class="n">check_out__isnull</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="o">|</span> <span class="n">Q</span><span class="p">(</span><span class="n">check_out__gt</span><span class="o">=</span><span class="n">target_date</span><span class="p">),</span>
+    <span class="n">check_in__lte</span><span class="o">=</span><span class="n">target_date</span>
+<span class="p">)</span><span class="o">.</span><span class="n">values_list</span><span class="p">(</span><span class="s2">"room_id"</span><span class="p">,</span> <span class="n">flat</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="n">free_rooms</span> <span class="o">=</span> <span class="n">Room</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">exclude</span><span class="p">(</span>
+    <span class="n">pk__in</span><span class="o">=</span><span class="n">occupied_room_ids</span>
+<span class="p">)</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/free-rooms/?date=2026-12-10</span>
+</code></pre></div>
+<p>Из шести номеров гостиницы три оказались свободными:
+101, 202 и 302.</p>
+<p>Частично занятые номера не считаются свободными.</p>
+<p><img alt="Получение свободных номеров" src="../img/hotel/image-26.png" /></p>
+<h3 id="75">7.5. Клиенты, проживавшие в те же дни</h3>
+<p>Запрос определяет клиентов, периоды проживания которых
+пересекаются с периодами проживания заданного клиента.</p>
+<p>Условия пересечения формируются для каждого периода
+проживания и объединяются с помощью объекта <code>Q</code>.</p>
+<p>Сам выбранный клиент исключается из результата:</p>
+<div class="highlight"><pre><span></span><code><span class="n">matching_stays</span> <span class="o">=</span> <span class="n">Stay</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">conditions</span>
+<span class="p">)</span><span class="o">.</span><span class="n">exclude</span><span class="p">(</span><span class="n">client</span><span class="o">=</span><span class="n">client</span><span class="p">)</span>
+
+<span class="n">clients</span> <span class="o">=</span> <span class="n">Client</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">pk__in</span><span class="o">=</span><span class="n">matching_stays</span><span class="o">.</span><span class="n">values_list</span><span class="p">(</span>
+        <span class="s2">"client_id"</span><span class="p">,</span>
+        <span class="n">flat</span><span class="o">=</span><span class="kc">True</span>
+    <span class="p">)</span>
+<span class="p">)</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"id"</span><span class="p">)</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/same-period-clients/?client_id=1&amp;date_from=2026-12-08&amp;date_to=2026-12-10</span>
+</code></pre></div>
+<p>Найдено пять клиентов, проживавших в гостинице
+в те же дни, что и Иванов Алексей.
+В ответе также указаны города их проживания.</p>
+<p><img alt="Получение клиентов с пересекающимися периодами проживания" src="../img/hotel/image-27.png" /></p>
+<h3 id="76">7.6. Квартальный отчёт</h3>
+<p>Квартальный отчёт содержит следующие показатели:</p>
+<ul>
+<li>количество клиентов по каждому номеру;</li>
+<li>количество номеров на каждом этаже;</li>
+<li>доход от каждого номера;</li>
+<li>общий доход гостиницы.</li>
+</ul>
+<p>Для определения количества суток занятости номера
+используется функция <code>calculate_occupied_days()</code>,
+объединяющая пересекающиеся интервалы проживания.</p>
+<p>Это позволяет избежать повторного начисления стоимости
+при одновременном проживании нескольких клиентов
+в одном номере.</p>
+<p>Доход рассчитывается следующим образом:</p>
+<div class="highlight"><pre><span></span><code><span class="n">occupied_days</span> <span class="o">=</span> <span class="n">calculate_occupied_days</span><span class="p">(</span>
+    <span class="n">room_intervals</span><span class="p">[</span><span class="n">room</span><span class="o">.</span><span class="n">pk</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="n">price</span> <span class="o">=</span> <span class="n">room</span><span class="o">.</span><span class="n">room_type</span><span class="o">.</span><span class="n">price_per_day</span>
+<span class="n">income</span> <span class="o">=</span> <span class="n">price</span> <span class="o">*</span> <span class="n">occupied_days</span>
+
+<span class="n">total_income</span> <span class="o">+=</span> <span class="n">income</span>
+</code></pre></div>
+<p>Количество номеров на каждом этаже определяется
+с помощью агрегатной функции <code>Count</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">floors</span> <span class="o">=</span> <span class="n">Floor</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span>
+    <span class="n">rooms_count</span><span class="o">=</span><span class="n">Count</span><span class="p">(</span><span class="s2">"rooms"</span><span class="p">)</span>
+<span class="p">)</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s2">"number"</span><span class="p">)</span>
+</code></pre></div>
+<h4 id="iv">Отчёт за IV квартал</h4>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/quarterly/?year=2026&amp;quarter=4&amp;as_of=2026-12-10</span>
+</code></pre></div>
+<p><img alt="Квартальный отчёт — статистика по номерам" src="../img/hotel/image-28.png" /></p>
+<p><img alt="Квартальный отчёт — итоговые показатели" src="../img/hotel/image-29.png" />
+| Номер | Клиенты | Сутки занятости | Доход, руб. |
+|-------|--------:|----------------:|------------:|
+| 101 | 1 | 3 | 6000 |
+| 102 | 2 | 2 | 7000 |
+| 201 | 3 | 4 | 20000 |
+| 202 | 1 | 3 | 6000 |
+| 301 | 1 | 1 | 3500 |
+| 302 | 0 | 0 | 0 |
+| <strong>Итого</strong> | — | <strong>13</strong> | <strong>42500</strong> |</p>
+<p>Расчётный доход гостиницы на начало 10 декабря
+составил 42 500 рублей. На каждом этаже расположено
+по два номера.</p>
+<p>При расчёте используются текущие тарифы за номер,
+а не сведения о фактических платежах.</p>
+<h4 id="_7">Отчёт за период без проживаний</h4>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/reports/quarterly/?year=2026&amp;quarter=3&amp;as_of=2026-12-10</span>
+</code></pre></div>
+<p><img alt="Отчёт за период без проживаний" src="../img/hotel/image-30.png" /></p>
+<p><img alt="Итоговые показатели отчёта" src="../img/hotel/image-31.png" /></p>
+<p>При отсутствии записей о проживании отчёт сохраняет
+информацию обо всех номерах и этажах.
+Общий доход составляет ноль рублей.</p>
+<h4 id="_8">Проверка входных параметров</h4>
+<p>При указании квартала за пределами диапазона от 1 до 4
+сервер возвращает статус <code>400 Bad Request</code>.</p>
+<p><img alt="Проверка номера квартала" src="../img/hotel/image-32.png" /></p>
+<h3 id="77">7.7. Операции администратора гостиницы</h3>
+<p>Основные операции администратора реализованы
+с помощью ранее созданных CRUD-эндпоинтов.
+Для их проверки использован <code>APIClient</code>
+Django REST Framework.</p>
+<h4 id="771">7.7.1. Приём сотрудника на работу</h4>
+<div class="highlight"><pre><span></span><code><span class="err">POST /api/employees/</span>
+</code></pre></div>
+<p>Создана запись о новом сотруднике Андреевой Ирине.
+Сервер вернул статус <code>201 Created</code>.</p>
+<p><img alt="Приём сотрудника на работу" src="../img/hotel/image-33.png" /></p>
+<h4 id="772">7.7.2. Изменение графика уборки</h4>
+<div class="highlight"><pre><span></span><code><span class="err">POST /api/cleaning-schedules/</span>
+<span class="err">PATCH /api/cleaning-schedules/10/</span>
+</code></pre></div>
+<p>Для сотрудника создан график уборки первого этажа,
+после чего этаж изменён на третий.
+Операция обновления завершилась со статусом <code>200 OK</code>.</p>
+<p><img alt="Создание и изменение графика уборки" src="../img/hotel/image-34.png" /></p>
+<h4 id="_9">Проверка пересечения графиков уборки</h4>
+<p>Сотрудник может убирать разные этажи в разные дни недели.
+При этом назначение сотрудника на разные этажи
+в один и тот же день не допускается.</p>
+<p>В сериализаторе <code>CleaningScheduleSerializer</code>
+реализована дополнительная проверка пересечения графиков:</p>
+<div class="highlight"><pre><span></span><code><span class="n">overlapping</span> <span class="o">=</span> <span class="n">CleaningSchedule</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">Q</span><span class="p">(</span><span class="n">valid_to__isnull</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="o">|</span> <span class="n">Q</span><span class="p">(</span><span class="n">valid_to__gte</span><span class="o">=</span><span class="n">valid_from</span><span class="p">),</span>
+    <span class="n">employee</span><span class="o">=</span><span class="n">employee</span><span class="p">,</span>
+    <span class="n">weekday</span><span class="o">=</span><span class="n">weekday</span>
+<span class="p">)</span><span class="o">.</span><span class="n">exclude</span><span class="p">(</span><span class="n">floor</span><span class="o">=</span><span class="n">floor</span><span class="p">)</span>
+</code></pre></div>
+<p>Для найденных записей проверяется наличие общего дня
+уборки в пределах пересекающихся периодов.</p>
+<p>При попытке назначить сотрудника на другой этаж
+в тот же день сервер возвращает статус <code>400 Bad Request</code>.</p>
+<p><img alt="Проверка пересечения графиков уборки" src="../img/hotel/image-46.png" /></p>
+<p>Создание графика на другой день недели выполняется успешно,
+а его последующее изменение, приводящее к конфликту,
+отклоняется сервером.</p>
+<p><img alt="Проверка графика при обновлении" src="../img/hotel/image-48.png" />!</p>
+<h4 id="773">7.7.3. Увольнение сотрудника</h4>
+<div class="highlight"><pre><span></span><code><span class="err">PATCH /api/cleaning-schedules/10/</span>
+<span class="err">PATCH /api/employees/6/</span>
+</code></pre></div>
+<p>Установлены дата окончания действия графика уборки
+и дата увольнения сотрудника.
+Оба запроса завершились со статусом <code>200 OK</code>.</p>
+<p>Запись о сотруднике сохраняется в базе данных
+для ведения истории работы.</p>
+<p><img alt="Увольнение сотрудника" src="../img/hotel/image-35.png" /></p>
+<h4 id="774">7.7.4. Заселение клиента</h4>
+<div class="highlight"><pre><span></span><code><span class="err">POST /api/stays/</span>
+</code></pre></div>
+<p>Создана запись о заселении Иванова Алексея
+в номер 101 без указания даты выселения.
+Сервер вернул статус <code>201 Created</code>.</p>
+<p><img alt="Заселение клиента" src="../img/hotel/image-36.png" /></p>
+<h4 id="775">7.7.5. Выселение клиента</h4>
+<div class="highlight"><pre><span></span><code><span class="err">PATCH /api/stays/10/</span>
+</code></pre></div>
+<p>Для созданной записи установлена дата выселения
+15 декабря 2026 года.
+Сервер вернул статус <code>200 OK</code>.</p>
+<p><img alt="Выселение клиента" src="../img/hotel/image-37.png" /></p>
+<p>После завершения тестирования временные записи
+удалены со статусом <code>204 No Content</code>.</p>
+<h2 id="8-djoser">8. Регистрация и авторизация с помощью Djoser</h2>
+<p>Для реализации регистрации и авторизации пользователей
+используется библиотека Djoser, которая предоставляет
+готовые эндпоинты для работы с учётными записями
+и токенами доступа.</p>
+<h3 id="81-djoser">8.1. Подключение и настройка Djoser</h3>
+<p>Установка библиотеки выполнена с помощью <code>pip</code>.</p>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">djoser</span><span class="o">==</span><span class="m">2</span>.3.5
+</code></pre></div>
+<p><img alt="Установка Djoser" src="../img/hotel/image-38.png" /></p>
+<p>В файле <code>hotel_project/settings.py</code> подключены
+дополнительные приложения:</p>
+<div class="highlight"><pre><span></span><code><span class="s2">"rest_framework.authtoken"</span><span class="p">,</span>
+<span class="s2">"djoser"</span><span class="p">,</span>
+</code></pre></div>
+<p>Для авторизации настроены два способа аутентификации:</p>
+<div class="highlight"><pre><span></span><code><span class="n">REST_FRAMEWORK</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"DEFAULT_AUTHENTICATION_CLASSES"</span><span class="p">:</span> <span class="p">[</span>
+        <span class="s2">"rest_framework.authentication.TokenAuthentication"</span><span class="p">,</span>
+        <span class="s2">"rest_framework.authentication.SessionAuthentication"</span><span class="p">,</span>
+    <span class="p">],</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><code>TokenAuthentication</code> используется для доступа к API
+по токену, а <code>SessionAuthentication</code> сохраняет возможность
+работы через браузер.</p>
+<p>После настройки выполнены миграции для создания
+таблицы хранения токенов.</p>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>manage.py<span class="w"> </span>migrate
+python<span class="w"> </span>manage.py<span class="w"> </span>showmigrations<span class="w"> </span>authtoken
+</code></pre></div>
+<p><img alt="Миграции приложения authtoken" src="../img/hotel/image-39.png" /></p>
+<p>В файле <code>hotel_project/urls.py</code> зарегистрированы
+маршруты Djoser:</p>
+<div class="highlight"><pre><span></span><code><span class="n">path</span><span class="p">(</span><span class="s2">"auth/"</span><span class="p">,</span> <span class="n">include</span><span class="p">(</span><span class="s2">"djoser.urls"</span><span class="p">)),</span>
+<span class="n">path</span><span class="p">(</span><span class="s2">"auth/"</span><span class="p">,</span> <span class="n">include</span><span class="p">(</span><span class="s2">"djoser.urls.authtoken"</span><span class="p">)),</span>
+</code></pre></div>
+<p>Для проверки подключения выполнен запрос <code>GET /auth/</code>.
+Сервер вернул статус <code>200 OK</code>.</p>
+<p><img alt="Подключение Djoser к приложению" src="../img/hotel/image-40.png" /></p>
+<h3 id="82">8.2. Регистрация пользователя</h3>
+<p>Для проверки регистрации с помощью <code>APIClient</code>
+создана учётная запись <code>hotel_operator</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">response</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/auth/users/"</span><span class="p">,</span> <span class="p">{</span>
+    <span class="s2">"username"</span><span class="p">:</span> <span class="s2">"hotel_operator"</span><span class="p">,</span>
+    <span class="s2">"email"</span><span class="p">:</span> <span class="s2">"operator@example.com"</span><span class="p">,</span>
+    <span class="s2">"password"</span><span class="p">:</span> <span class="n">password</span>
+<span class="p">},</span> <span class="nb">format</span><span class="o">=</span><span class="s2">"json"</span><span class="p">)</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>201 Created</code> и данные
+зарегистрированного пользователя.</p>
+<p><img alt="Регистрация пользователя" src="../img/hotel/image-41.png" /></p>
+<p>Пароль не возвращается в ответе сервера.</p>
+<h3 id="83">8.3. Авторизация по токену</h3>
+<p>Для получения токена передаются имя пользователя
+и пароль.</p>
+<div class="highlight"><pre><span></span><code><span class="n">response</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/auth/token/login/"</span><span class="p">,</span> <span class="p">{</span>
+    <span class="s2">"username"</span><span class="p">:</span> <span class="s2">"hotel_operator"</span><span class="p">,</span>
+    <span class="s2">"password"</span><span class="p">:</span> <span class="n">password</span>
+<span class="p">},</span> <span class="nb">format</span><span class="o">=</span><span class="s2">"json"</span><span class="p">)</span>
+
+<span class="n">token</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">json</span><span class="p">()[</span><span class="s2">"auth_token"</span><span class="p">]</span>
+</code></pre></div>
+<p>При успешной авторизации сервер возвращает
+статус <code>200 OK</code> и токен доступа.</p>
+<p><img alt="Получение токена авторизации" src="../img/hotel/image-42.png" /></p>
+<p>В целях безопасности на изображении представлена
+только часть токена.</p>
+<h3 id="84">8.4. Получение информации о текущем пользователе</h3>
+<p>Для выполнения авторизованных запросов токен
+передаётся в HTTP-заголовке <code>Authorization</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">api</span><span class="o">.</span><span class="n">credentials</span><span class="p">(</span>
+    <span class="n">HTTP_AUTHORIZATION</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Token </span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s2">"</span>
+<span class="p">)</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/auth/users/me/"</span><span class="p">)</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>200 OK</code> и информацию
+о текущем пользователе.</p>
+<p><img alt="Получение информации о текущем пользователе" src="../img/hotel/image-43.png" /></p>
+<h3 id="85-api">8.5. Проверка доступа к защищённому API</h3>
+<p>Для проверки работы токена выполнен запрос
+к списку номеров гостиницы:</p>
+<div class="highlight"><pre><span></span><code><span class="err">GET /api/rooms/</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>200 OK</code> и сведения
+о шести номерах гостиницы.</p>
+<p><img alt="Доступ к API с использованием токена" src="../img/hotel/image-44.png" /></p>
+<h3 id="86">8.6. Выход из системы</h3>
+<p>Для завершения сеанса выполнен запрос:</p>
+<div class="highlight"><pre><span></span><code><span class="err">POST /auth/token/logout/</span>
+</code></pre></div>
+<p>Сервер вернул статус <code>204 No Content</code>.</p>
+<p>При повторном запросе информации о текущем
+пользователе с прежним токеном получен статус
+<code>401 Unauthorized</code>.</p>
+<p><img alt="Выход из системы и проверка токена" src="../img/hotel/image-45.png" /></p>
+<p>После выхода из системы ранее выданный токен
+больше не предоставляет доступ к защищённым ресурсам.</p>
+<p>В текущей реализации доступ к ресурсам гостиницы
+предоставляется аутентифицированным пользователям
+без дополнительного разделения прав по ролям.</p>
+<h2 id="9-api">9. Документация API</h2>
+<p>REST API предоставляет доступ к данным гостиницы,
+бизнес-запросам и функциям управления учётными записями.</p>
+<p>Базовый адрес приложения:</p>
+<div class="highlight"><pre><span></span><code>http://127.0.0.1:8000/
+</code></pre></div>
+<p>Обмен данными осуществляется в формате JSON.
+Для доступа к защищённым ресурсам используется
+токен авторизации.</p>
+<div class="highlight"><pre><span></span><code><span class="err">Authorization: Token &lt;auth_token&gt;</span>
+<span class="err">Content-Type: application/json</span>
+</code></pre></div>
+<h3 id="91-crud-">9.1. CRUD-эндпоинты</h3>
+<p>Для каждой модели реализованы стандартные операции
+создания, получения, обновления и удаления объектов.</p>
+<table>
+<thead>
+<tr>
+<th>Ресурс</th>
+<th>URL списка</th>
+<th>URL объекта</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Типы номеров</td>
+<td><code>/api/room-types/</code></td>
+<td><code>/api/room-types/{id}/</code></td>
+</tr>
+<tr>
+<td>Этажи</td>
+<td><code>/api/floors/</code></td>
+<td><code>/api/floors/{id}/</code></td>
+</tr>
+<tr>
+<td>Номера</td>
+<td><code>/api/rooms/</code></td>
+<td><code>/api/rooms/{id}/</code></td>
+</tr>
+<tr>
+<td>Клиенты</td>
+<td><code>/api/clients/</code></td>
+<td><code>/api/clients/{id}/</code></td>
+</tr>
+<tr>
+<td>Проживания</td>
+<td><code>/api/stays/</code></td>
+<td><code>/api/stays/{id}/</code></td>
+</tr>
+<tr>
+<td>Сотрудники</td>
+<td><code>/api/employees/</code></td>
+<td><code>/api/employees/{id}/</code></td>
+</tr>
+<tr>
+<td>Графики уборки</td>
+<td><code>/api/cleaning-schedules/</code></td>
+<td><code>/api/cleaning-schedules/{id}/</code></td>
+</tr>
+</tbody>
+</table>
+<p>Для перечисленных ресурсов доступны следующие методы:</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Назначение</th>
+<th>Успешный ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>URL списка</td>
+<td>Получение списка объектов</td>
+<td>200 OK</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>URL списка</td>
+<td>Создание объекта</td>
+<td>201 Created</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>URL объекта</td>
+<td>Получение объекта по ID</td>
+<td>200 OK</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>URL объекта</td>
+<td>Полное обновление</td>
+<td>200 OK</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td>URL объекта</td>
+<td>Частичное обновление</td>
+<td>200 OK</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>URL объекта</td>
+<td>Удаление объекта</td>
+<td>204 No Content</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_10">Поля запросов</h4>
+<table>
+<thead>
+<tr>
+<th>Ресурс</th>
+<th>Поля для создания и обновления</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RoomType</td>
+<td><code>name</code>, <code>capacity</code>, <code>price_per_day</code></td>
+</tr>
+<tr>
+<td>Floor</td>
+<td><code>number</code></td>
+</tr>
+<tr>
+<td>Room</td>
+<td><code>number</code>, <code>floor</code>, <code>room_type</code>, <code>phone</code></td>
+</tr>
+<tr>
+<td>Client</td>
+<td><code>passport_number</code>, <code>last_name</code>, <code>first_name</code>, <code>patronymic</code>, <code>city</code></td>
+</tr>
+<tr>
+<td>Stay</td>
+<td><code>client</code>, <code>room</code>, <code>check_in</code>, <code>check_out</code></td>
+</tr>
+<tr>
+<td>Employee</td>
+<td><code>last_name</code>, <code>first_name</code>, <code>patronymic</code>, <code>hire_date</code>, <code>dismissal_date</code></td>
+</tr>
+<tr>
+<td>CleaningSchedule</td>
+<td><code>employee</code>, <code>floor</code>, <code>weekday</code>, <code>valid_from</code>, <code>valid_to</code></td>
+</tr>
+</tbody>
+</table>
+<p>Связанные объекты при создании и обновлении передаются
+в виде идентификаторов.</p>
+<p>Поля <code>check_out</code>, <code>dismissal_date</code> и <code>valid_to</code>
+могут принимать значение <code>null</code>.</p>
+<p>Поле <code>patronymic</code> может быть пустым.
+Идентификатор <code>id</code> формируется автоматически.</p>
+<p>При использовании метода <code>PATCH</code> передаются
+только изменяемые поля.</p>
+<h4 id="_11">Вложенная сериализация</h4>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/floors/{id}/</code></td>
+<td>Информация об этаже и список связанных номеров</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/clients/{id}/</code></td>
+<td>Информация о клиенте и список номеров, в которых он проживал</td>
+</tr>
+</tbody>
+</table>
+<h3 id="92-">9.2. Бизнес-запросы</h3>
+<p>Все бизнес-запросы выполняются методом <code>GET</code>.
+Параметры передаются в строке запроса.</p>
+<table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Параметры</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/api/reports/room-clients/</code></td>
+<td><code>room</code>, <code>date_from</code>, <code>date_to</code></td>
+<td>Клиенты заданного номера и их количество</td>
+</tr>
+<tr>
+<td><code>/api/reports/clients-by-city/</code></td>
+<td><code>city</code></td>
+<td>Клиенты из указанного города и их количество</td>
+</tr>
+<tr>
+<td><code>/api/reports/cleaners/</code></td>
+<td><code>client_id</code>, <code>weekday</code>, <code>date_from</code>, <code>date_to</code></td>
+<td>Сотрудники, ответственные за уборку номера</td>
+</tr>
+<tr>
+<td><code>/api/reports/free-rooms/</code></td>
+<td><code>date</code></td>
+<td>Количество и список свободных номеров</td>
+</tr>
+<tr>
+<td><code>/api/reports/same-period-clients/</code></td>
+<td><code>client_id</code>, <code>date_from</code>, <code>date_to</code></td>
+<td>Клиенты с пересекающимися периодами проживания</td>
+</tr>
+<tr>
+<td><code>/api/reports/quarterly/</code></td>
+<td><code>year</code>, <code>quarter</code>, <code>as_of</code></td>
+<td>Статистика по номерам, этажам и доходам</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_12">Описание параметров</h4>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Тип</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>room</code></td>
+<td>string</td>
+<td>Номер комнаты</td>
+</tr>
+<tr>
+<td><code>client_id</code></td>
+<td>integer</td>
+<td>Идентификатор клиента</td>
+</tr>
+<tr>
+<td><code>city</code></td>
+<td>string</td>
+<td>Город проживания клиента</td>
+</tr>
+<tr>
+<td><code>date_from</code></td>
+<td>date</td>
+<td>Начало периода</td>
+</tr>
+<tr>
+<td><code>date_to</code></td>
+<td>date</td>
+<td>Окончание периода</td>
+</tr>
+<tr>
+<td><code>date</code></td>
+<td>date</td>
+<td>Дата проверки занятости номеров</td>
+</tr>
+<tr>
+<td><code>weekday</code></td>
+<td>integer</td>
+<td>День недели от 1 до 7</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>integer</td>
+<td>Год отчёта, от 1 до 9998</td>
+</tr>
+<tr>
+<td><code>quarter</code></td>
+<td>integer</td>
+<td>Номер квартала от 1 до 4</td>
+</tr>
+<tr>
+<td><code>as_of</code></td>
+<td>date</td>
+<td>Дата формирования отчёта, не включаемая в расчёт суток занятости</td>
+</tr>
+</tbody>
+</table>
+<p>Даты передаются в формате <code>YYYY-MM-DD</code>.</p>
+<p>Параметры <code>date</code>, <code>year</code> и <code>as_of</code> являются
+необязательными. При их отсутствии используются
+текущая дата или текущий год.</p>
+<p>Остальные параметры обязательны для соответствующих
+запросов.</p>
+<h4 id="_13">Структура ответов</h4>
+<table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th>Основные поля ответа</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Room Clients Report</td>
+<td><code>room</code>, <code>date_from</code>, <code>date_to</code>, <code>count</code>, <code>clients</code></td>
+</tr>
+<tr>
+<td>City Clients Report</td>
+<td><code>city</code>, <code>count</code>, <code>clients</code></td>
+</tr>
+<tr>
+<td>Cleaners Report</td>
+<td><code>client</code>, <code>weekday</code>, <code>date_from</code>, <code>date_to</code>, <code>count</code>, <code>employees</code>, <code>assignments</code></td>
+</tr>
+<tr>
+<td>Free Rooms Report</td>
+<td><code>date</code>, <code>total_rooms</code>, <code>occupied_count</code>, <code>free_count</code>, <code>free_rooms</code></td>
+</tr>
+<tr>
+<td>Same Period Clients Report</td>
+<td><code>client</code>, <code>date_from</code>, <code>date_to</code>, <code>count</code>, <code>clients</code></td>
+</tr>
+<tr>
+<td>Quarterly Report</td>
+<td><code>year</code>, <code>quarter</code>, <code>date_from</code>, <code>date_to</code>, <code>as_of</code>, <code>calculation_end_exclusive</code>, <code>rooms</code>, <code>floors</code>, <code>total_rooms</code>, <code>total_income</code></td>
+</tr>
+</tbody>
+</table>
+<p>При успешном выполнении бизнес-запроса сервер
+возвращает статус <code>200 OK</code>.</p>
+<p>Примеры запросов и результаты их выполнения
+представлены в разделе 7.</p>
+<h3 id="93">9.3. Операции администратора</h3>
+<table>
+<thead>
+<tr>
+<th>Операция</th>
+<th>Метод</th>
+<th>Endpoint</th>
+<th>Передаваемые данные</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Приём сотрудника</td>
+<td>POST</td>
+<td><code>/api/employees/</code></td>
+<td>ФИО, дата приёма</td>
+</tr>
+<tr>
+<td>Увольнение сотрудника</td>
+<td>PATCH</td>
+<td><code>/api/employees/{id}/</code></td>
+<td><code>dismissal_date</code></td>
+</tr>
+<tr>
+<td>Создание графика уборки</td>
+<td>POST</td>
+<td><code>/api/cleaning-schedules/</code></td>
+<td>Сотрудник, этаж, день недели, период</td>
+</tr>
+<tr>
+<td>Изменение графика</td>
+<td>PATCH</td>
+<td><code>/api/cleaning-schedules/{id}/</code></td>
+<td>Изменяемые поля графика</td>
+</tr>
+<tr>
+<td>Заселение клиента</td>
+<td>POST</td>
+<td><code>/api/stays/</code></td>
+<td><code>client</code>, <code>room</code>, <code>check_in</code>, <code>check_out</code></td>
+</tr>
+<tr>
+<td>Выселение клиента</td>
+<td>PATCH</td>
+<td><code>/api/stays/{id}/</code></td>
+<td><code>check_out</code></td>
+</tr>
+</tbody>
+</table>
+<p>При увольнении сотрудника предварительно завершается
+действие соответствующих графиков уборки.</p>
+<h3 id="94">9.4. Регистрация и авторизация</h3>
+<p>Для работы с учётными записями используются
+эндпоинты Djoser.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Endpoint</th>
+<th>Параметры</th>
+<th>Успешный ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/</code></td>
+<td><code>username</code>, <code>email</code>, <code>password</code></td>
+<td>201 Created — данные пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/login/</code></td>
+<td><code>username</code>, <code>password</code></td>
+<td>200 OK — <code>auth_token</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/me/</code></td>
+<td>Токен в заголовке</td>
+<td>200 OK — данные текущего пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/logout/</code></td>
+<td>Токен в заголовке</td>
+<td>204 No Content</td>
+</tr>
+</tbody>
+</table>
+<p>Примеры регистрации, авторизации и использования
+токена представлены в разделе 8.</p>
+<h3 id="95">9.5. Коды ответов сервера</h3>
+<table>
+<thead>
+<tr>
+<th>HTTP-код</th>
+<th>Описание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200 OK</td>
+<td>Запрос успешно выполнен</td>
+</tr>
+<tr>
+<td>201 Created</td>
+<td>Объект успешно создан</td>
+</tr>
+<tr>
+<td>204 No Content</td>
+<td>Объект удалён или выполнен выход из системы</td>
+</tr>
+<tr>
+<td>400 Bad Request</td>
+<td>Некорректные данные или нарушение бизнес-ограничений</td>
+</tr>
+<tr>
+<td>401 Unauthorized</td>
+<td>Отсутствует действительный токен или другая аутентификация</td>
+</tr>
+<tr>
+<td>403 Forbidden</td>
+<td>Доступ запрещён, например при нарушении проверки CSRF</td>
+</tr>
+<tr>
+<td>404 Not Found</td>
+<td>Запрашиваемый объект не найден</td>
+</tr>
+<tr>
+<td>405 Method Not Allowed</td>
+<td>HTTP-метод не поддерживается</td>
+</tr>
+<tr>
+<td>409 Conflict</td>
+<td>Удаление объекта невозможно из-за связанных записей</td>
+</tr>
+</tbody>
+</table>
+<p>Пример ответа при нарушении вместимости номера:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"room"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Превышена допустимая вместимость номера."</span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Пример ответа при конфликте графиков уборки:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"floor"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"Сотрудник уже назначен на другой этаж в этот день."</span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Пример ответа при попытке удалить связанный объект:</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"detail"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Удаление невозможно: объект связан с другими записями."</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="10">10. Вывод</h2>
+<p>В ходе лабораторной работы разработана серверная часть
+информационной системы гостиницы с использованием Django,
+Django REST Framework и PostgreSQL.</p>
+<p>Спроектирована база данных, реализованы модели,
+связи между ними и ограничения целостности данных.</p>
+<p>REST API обеспечивает выполнение CRUD-операций,
+получение связанных объектов, выполнение бизнес-запросов
+и формирование квартального отчёта.</p>
+<p>Для регистрации и авторизации пользователей подключена
+библиотека Djoser с использованием токенов доступа.</p>
+<p>Проведённое тестирование подтвердило корректность работы
+основных эндпоинтов и обработки некорректных данных.
+Для реализованного API подготовлена документация
+с описанием методов, параметров и форматов ответов.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
