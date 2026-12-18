@@ -1,0 +1,2674 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr3/report_hotel/">
+      
+      
+        <link rel="next" href="../report_4_2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Практика 4.1 - Веб-программирование. Нгуен Динь Нам. K3340</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#41" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Нгуен Динь Нам. K3340" class="md-header__button md-logo" aria-label="Веб-программирование. Нгуен Динь Нам. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Нгуен Динь Нам. K3340
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Практика 4.1
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Нгуен Динь Нам. K3340" class="md-nav__button md-logo" aria-label="Веб-программирование. Нгуен Динь Нам. K3340" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Нгуен Динь Нам. K3340
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_2_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 2.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_2_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 2.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_2_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 2.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report_study_board/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TStudy — Доска домашних заданий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report_3_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report_3_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практическая работа 3.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report_hotel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Администратор гостиницы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.1
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#javascript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Базовые конструкции JavaScript
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Цель работы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Подготовка и первый запуск
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Переменные и типы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Переменные и типы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Самостоятельное задание
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Операторы и преобразование значений
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Условия и циклы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Условия и циклы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Циклы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Самостоятельное задание
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Функции и область видимости
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Функции и область видимости">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Область видимости
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#this" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Методы объектов и this
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Объекты и массивы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Объекты и массивы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сортировка массива
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Самостоятельное задание
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-spread" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Деструктуризация, spread и отсутствующие данные
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Деструктуризация, spread и отсутствующие данные">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Обработка отсутствующих данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модули: import и export
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. JSON и обработка ошибок
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. JSON и обработка ошибок">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Обработка ошибок
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-dom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. DOM и события
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-promise-async-await" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Асинхронная загрузка: Promise, async и await
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Асинхронная загрузка: Promise, async и await">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка загрузки данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Обработка ошибок загрузки
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Итоговый пример — каталог воинов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Итоговый пример — каталог воинов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура приложения
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поиск и отображение данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Добавление персонажа
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка вводимых данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Загрузка данных и обработка ошибок
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#http-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка HTTP-запросов
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Упражнения для самостоятельной работы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Упражнения для самостоятельной работы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1. Отображение пустого результата поиска
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.2. Фильтрация по расе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#123" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.3. Удаление записи
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#124" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.4. Сортировка по имени
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#125" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.5. Добавление уровня персонажа
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#126" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.6. Адаптация приложения под предметную область
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-vuejs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Самопроверка и переход к Vue.js
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Самопроверка и переход к Vue.js">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-const-let-const" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Чем const отличается от let и почему объект в const можно изменять?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Чем === отличается от == и зачем преобразовывать ввод из формы?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-map-filter-find-reduce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Что возвращают map, filter, find и reduce?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-this" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Чем функция отличается от её вызова и что происходит с this в стрелочной функции?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-javascript-json-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Чем объект JavaScript отличается от JSON-строки?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-fetch-api-await-responseok" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Почему для Fetch API нужны await, проверка response.ok и обработка ошибок?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Зачем отменять стандартную отправку формы и повторно отображать список?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Почему локальное изменение массива не создаёт запись в базе данных?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../report_4_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../report_4_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hotel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Администратор гостиницы — клиентская часть
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#javascript" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Базовые конструкции JavaScript
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Цель работы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Подготовка и первый запуск
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Переменные и типы данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Переменные и типы данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Самостоятельное задание
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Операторы и преобразование значений
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Условия и циклы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Условия и циклы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Циклы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Самостоятельное задание
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Функции и область видимости
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Функции и область видимости">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Область видимости
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#this" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Методы объектов и this
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Объекты и массивы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Объекты и массивы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Сортировка массива
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Самостоятельное задание
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-spread" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Деструктуризация, spread и отсутствующие данные
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Деструктуризация, spread и отсутствующие данные">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Обработка отсутствующих данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модули: import и export
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. JSON и обработка ошибок
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. JSON и обработка ошибок">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Обработка ошибок
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-dom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. DOM и события
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-promise-async-await" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Асинхронная загрузка: Promise, async и await
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Асинхронная загрузка: Promise, async и await">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка загрузки данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Обработка ошибок загрузки
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Итоговый пример — каталог воинов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Итоговый пример — каталог воинов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура приложения
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поиск и отображение данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Добавление персонажа
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка вводимых данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Загрузка данных и обработка ошибок
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#http-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка HTTP-запросов
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Упражнения для самостоятельной работы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Упражнения для самостоятельной работы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1. Отображение пустого результата поиска
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.2. Фильтрация по расе
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#123" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.3. Удаление записи
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#124" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.4. Сортировка по имени
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#125" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.5. Добавление уровня персонажа
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#126" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.6. Адаптация приложения под предметную область
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-vuejs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Самопроверка и переход к Vue.js
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Самопроверка и переход к Vue.js">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-const-let-const" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Чем const отличается от let и почему объект в const можно изменять?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Чем === отличается от == и зачем преобразовывать ввод из формы?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-map-filter-find-reduce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Что возвращают map, filter, find и reduce?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-this" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Чем функция отличается от её вызова и что происходит с this в стрелочной функции?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-javascript-json-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Чем объект JavaScript отличается от JSON-строки?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-fetch-api-await-responseok" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Почему для Fetch API нужны await, проверка response.ok и обработка ошибок?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Зачем отменять стандартную отправку формы и повторно отображать список?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Почему локальное изменение массива не создаёт запись в базе данных?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="41">Практическое занятие 4.1</h1>
+<h2 id="javascript">Базовые конструкции JavaScript</h2>
+<p><strong>Студент:</strong> Нгуен Динь Нам<br />
+<strong>Группа:</strong> К3340</p>
+<h2 id="_1">Цель работы</h2>
+<p>Освоить основные конструкции JavaScript, необходимые для работы с Vue.js: переменные, условия, циклы, функции, объекты, массивы, события и асинхронную загрузку данных.</p>
+<h3 id="1">1. Подготовка и первый запуск</h3>
+<p>В каталоге <code>task_4_1</code> созданы два файла:</p>
+<ul>
+<li><code>index.html</code> — структура веб-страницы;</li>
+<li><code>main.js</code> — JavaScript-код.</li>
+</ul>
+<p>Скрипт подключается к HTML-документу с помощью тега:</p>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"./main.js"</span> <span class="na">defer</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Атрибут <code>defer</code> откладывает выполнение скрипта до завершения разбора HTML.</p>
+<p>Для проверки подключения в файл <code>main.js</code> добавлена команда:</p>
+<div class="highlight"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"JavaScript подключён"</span><span class="p">);</span>
+</code></pre></div>
+<p>Локальный HTTP-сервер запущен командой:</p>
+<div class="highlight"><pre><span></span><code><span class="n">python</span> <span class="n">-m</span> <span class="n">http</span><span class="p">.</span><span class="n">server</span> <span class="n">8080</span> <span class="p">-</span><span class="n">-bind</span> <span class="n">127</span><span class="p">.</span><span class="n">0</span><span class="p">.</span><span class="n">0</span><span class="p">.</span><span class="n">1</span>
+</code></pre></div>
+<p>После запуска сервера страница доступна по адресу <code>http://127.0.0.1:8080/</code>. Браузер отображает заголовок «Изучаем JavaScript», а в консоли появляется сообщение «JavaScript подключён».</p>
+<p><img alt="Первый запуск страницы и выполнение JavaScript" src="../img/task_4_1/image-1.png" /></p>
+<p>На вкладке Network файл <code>main.js</code> загружается со статусом HTTP 200.</p>
+<p><img alt="Проверка загрузки JavaScript-файла" src="../img/task_4_1/image-2.png" /></p>
+<h3 id="2">2. Переменные и типы данных</h3>
+<p>Для объявления переменных в JavaScript используются <code>const</code> и <code>let</code>. В данном примере имя персонажа остаётся неизменным, а его уровень увеличивается на единицу.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warriorName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">;</span>
+<span class="kd">let</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+
+<span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warriorName</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="p">);</span>
+</code></pre></div>
+<p>В консоли отображается <code>Анна 2</code>.</p>
+<p>Оператор <code>typeof</code> позволяет определить тип значения:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">;</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">10</span><span class="p">;</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<span class="kd">let</span><span class="w"> </span><span class="nx">selected</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="nx">name</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="nx">level</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="nx">active</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">selected</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="kc">null</span><span class="p">);</span>
+</code></pre></div>
+<p>Переменные <code>name</code>, <code>level</code> и <code>active</code> имеют типы <code>string</code>, <code>number</code> и <code>boolean</code> соответственно. Переменная <code>selected</code> не получила начального значения, поэтому содержит <code>undefined</code>. При этом <code>typeof null</code> возвращает <code>object</code>, что является особенностью JavaScript.</p>
+<p><img alt="Проверка типов данных" src="../img/task_4_1/image-3.png" /></p>
+<p>Объявление объекта через <code>const</code> не запрещает изменять его свойства:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warrior</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span>
+<span class="p">};</span>
+
+<span class="nx">warrior</span><span class="p">.</span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warrior</span><span class="p">.</span><span class="nx">level</span><span class="p">);</span>
+</code></pre></div>
+<p>После изменения свойство <code>level</code> принимает значение <code>2</code>, а сама переменная <code>warrior</code> продолжает ссылаться на тот же объект.</p>
+<h4 id="_2">Самостоятельное задание</h4>
+<p>Созданы три переменные, которые хранят имя, уровень и признак активности персонажа. Уровень объявлен через <code>let</code>, поскольку его значение изменяется.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warriorName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Нам"</span><span class="p">;</span>
+<span class="kd">let</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">5</span><span class="p">;</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+
+<span class="nx">level</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Имя:"</span><span class="p">,</span><span class="w"> </span><span class="nx">warriorName</span><span class="p">,</span><span class="w"> </span><span class="s2">"| Тип:"</span><span class="p">,</span><span class="w"> </span><span class="ow">typeof</span><span class="w"> </span><span class="nx">warriorName</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Уровень:"</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="p">,</span><span class="w"> </span><span class="s2">"| Тип:"</span><span class="p">,</span><span class="w"> </span><span class="ow">typeof</span><span class="w"> </span><span class="nx">level</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Активность:"</span><span class="p">,</span><span class="w"> </span><span class="nx">active</span><span class="p">,</span><span class="w"> </span><span class="s2">"| Тип:"</span><span class="p">,</span><span class="w"> </span><span class="ow">typeof</span><span class="w"> </span><span class="nx">active</span><span class="p">);</span>
+</code></pre></div>
+<p>После выполнения скрипта уровень увеличивается с 5 до 6. Консоль отображает значения всех трёх переменных и их типы.</p>
+<p><img alt="Результат самостоятельного задания" src="../img/task_4_1/image-4.png" /></p>
+<h3 id="3">3. Операторы и преобразование значений</h3>
+<p>Арифметические операторы используются для выполнения вычислений. При этом оператор <code>+</code> может как складывать числа, так и объединять строки.</p>
+<div class="highlight"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">5</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"5"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nb">Number</span><span class="p">(</span><span class="s2">"5"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">7</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">;</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">10</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="sb">`</span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">: уровень </span><span class="si">${</span><span class="nx">level</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+</code></pre></div>
+<p>Выражение <code>'5' + 2</code> возвращает строку <code>52</code>, поскольку один из операндов имеет строковый тип. После преобразования через <code>Number()</code> выполняется обычное сложение. Шаблонная строка позволяет подставить имя и уровень персонажа непосредственно в текст.</p>
+<p><img alt="Арифметические операции и шаблонные строки" src="../img/task_4_1/image-5.png" /></p>
+<p>Для сравнения значений используются операторы <code>===</code>, <code>!==</code>, а для проверки нескольких условий — логические операторы <code>&amp;&amp;</code>, <code>||</code> и <code>!</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">5</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">"5"</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">5</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nb">Number</span><span class="p">(</span><span class="s2">"5"</span><span class="p">));</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">10</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">5</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="mf">10</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">20</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="o">!</span><span class="kc">true</span><span class="p">);</span>
+</code></pre></div>
+<p>Первое выражение возвращает <code>false</code>, поскольку число и строка имеют разные типы. После преобразования строки в число результат сравнения становится <code>true</code>.</p>
+<p>Данные, полученные из полей формы, обычно представлены строками. Функция <code>Number()</code> позволяет преобразовать их в числа, а методы <code>Number.isFinite()</code> и <code>Number.isNaN()</code> используются для проверки результата.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">rawLevel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"12"</span><span class="p">;</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Number</span><span class="p">(</span><span class="nx">rawLevel</span><span class="p">);</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nb">Number</span><span class="p">.</span><span class="nb">isFinite</span><span class="p">(</span><span class="nx">level</span><span class="p">));</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nb">Number</span><span class="p">.</span><span class="nb">isNaN</span><span class="p">(</span><span class="nb">Number</span><span class="p">(</span><span class="s2">"воин"</span><span class="p">)));</span>
+</code></pre></div>
+<p>В первом случае строка <code>'12'</code> преобразуется в число. Строка <code>'воин'</code> не содержит числового значения, поэтому результатом преобразования становится <code>NaN</code>.</p>
+<p><img alt="Преобразование и проверка числовых значений" src="../img/task_4_1/image-6.png" /></p>
+<p>Пустое поле необходимо проверять до преобразования, поскольку <code>Number('')</code> возвращает <code>0</code>.</p>
+<h3 id="4">4. Условия и циклы</h3>
+<p>Условный оператор <code>if...else</code> позволяет выполнять разные действия в зависимости от значения выражения. В данном примере условие определяет, доступно ли задание персонажу с указанным уровнем.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">12</span><span class="p">;</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">level</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">10</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Доступ к заданию открыт"</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Нужно повысить уровень"</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">10</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s2">"Опытный"</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s2">"Новичок"</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">status</span><span class="p">);</span>
+</code></pre></div>
+<p>Уровень персонажа равен 12, поэтому доступ к заданию открыт. Тернарный оператор присваивает переменной <code>status</code> значение «Опытный».</p>
+<p><img alt="Проверка условного и тернарного операторов" src="../img/task_4_1/image-7.png" /></p>
+<p>Для выбора действия по конкретному значению используется оператор <code>switch</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">race</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"d"</span><span class="p">;</span>
+
+<span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="nx">race</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="s2">"s"</span><span class="o">:</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"student"</span><span class="p">);</span>
+<span class="w">    </span><span class="k">break</span><span class="p">;</span>
+<span class="w">  </span><span class="k">case</span><span class="w"> </span><span class="s2">"d"</span><span class="o">:</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"developer"</span><span class="p">);</span>
+<span class="w">    </span><span class="k">break</span><span class="p">;</span>
+<span class="w">  </span><span class="k">default</span><span class="o">:</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Другая категория"</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Значению <code>d</code> соответствует категория <code>developer</code>. Оператор <code>break</code> завершает выполнение выбранной ветки, а <code>default</code> обрабатывает остальные значения.</p>
+<h4 id="_3">Циклы</h4>
+<p>Цикл <code>for</code> выполняет заданное количество итераций, а <code>for...of</code> позволяет последовательно получать элементы массива без обращения к их индексам.</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">let</span><span class="w"> </span><span class="nx">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span><span class="w"> </span><span class="nx">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mf">3</span><span class="p">;</span><span class="w"> </span><span class="nx">i</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">i</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Иван"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ольга"</span><span class="p">];</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">const</span><span class="w"> </span><span class="nx">name</span><span class="w"> </span><span class="k">of</span><span class="w"> </span><span class="nx">names</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">name</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Первый цикл выводит числа от 1 до 3, второй — все имена из массива <code>names</code>.</p>
+<p><img alt="Выполнение циклов for и for...of" src="../img/task_4_1/image-8.png" /></p>
+<p>В отличие от <code>for</code>, цикл <code>while</code> проверяет условие перед каждой итерацией.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">let</span><span class="w"> </span><span class="nx">attempts</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
+
+<span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="nx">attempts</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">3</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">attempts</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="sb">`Попытка </span><span class="si">${</span><span class="nx">attempts</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>На каждой итерации счётчик <code>attempts</code> увеличивается на единицу. Когда его значение достигает 3, условие становится ложным и цикл завершается.</p>
+<h4 id="_4">Самостоятельное задание</h4>
+<p>Необходимо вывести элементы массива <code>[3, 10, 15, 7]</code>, значения которых не меньше 10, и определить их количество.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">levels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">10</span><span class="p">,</span><span class="w"> </span><span class="mf">15</span><span class="p">,</span><span class="w"> </span><span class="mf">7</span><span class="p">];</span>
+<span class="kd">let</span><span class="w"> </span><span class="nx">count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
+
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">const</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="k">of</span><span class="w"> </span><span class="nx">levels</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">level</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">10</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">level</span><span class="p">);</span>
+<span class="w">    </span><span class="nx">count</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="sb">`Количество подходящих значений: </span><span class="si">${</span><span class="nx">count</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+</code></pre></div>
+<p>Цикл <code>for...of</code> последовательно перебирает уровни персонажей. Если значение удовлетворяет условию <code>level &gt;= 10</code>, оно выводится в консоль, а счётчик увеличивается на единицу.</p>
+<p>Условию соответствуют два значения: 10 и 15.</p>
+<p><img alt="Результат самостоятельного задания" src="../img/task_4_1/image-9.png" /></p>
+<h3 id="5">5. Функции и область видимости</h3>
+<p>Функции позволяют объединить несколько действий и повторно использовать один и тот же код с разными входными данными.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">function</span><span class="w"> </span><span class="nx">describeWarrior</span><span class="p">(</span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">: уровень </span><span class="si">${</span><span class="nx">level</span><span class="si">}</span><span class="sb">`</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">describeWarrior</span><span class="p">(</span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="mf">10</span><span class="p">));</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">describeWarrior</span><span class="p">(</span><span class="s2">"Иван"</span><span class="p">));</span>
+</code></pre></div>
+<p>Функция <code>describeWarrior()</code> принимает имя и уровень персонажа, после чего возвращает строку с его описанием. Если уровень не передан, используется значение по умолчанию — 1.</p>
+<p>Для коротких операций удобно использовать стрелочные функции:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">isExperienced</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="nx">level</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">10</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">isExperienced</span><span class="p">(</span><span class="mf">12</span><span class="p">));</span>
+</code></pre></div>
+<p>Функция проверяет уровень персонажа и возвращает <code>true</code>, если он не меньше 10. Поскольку тело функции состоит из одного выражения, ключевое слово <code>return</code> можно опустить.</p>
+<h4 id="_5">Область видимости</h4>
+<p>Переменные, объявленные внутри функции, доступны только в пределах этой функции.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">function</span><span class="w"> </span><span class="nx">getNextLevel</span><span class="p">(</span><span class="nx">level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">nextLevel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">nextLevel</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">getNextLevel</span><span class="p">(</span><span class="mf">3</span><span class="p">));</span>
+</code></pre></div>
+<p>При вызове функции с аргументом 3 возвращается значение 4. Однако обращение к переменной <code>nextLevel</code> за пределами функции вызывает ошибку <code>ReferenceError</code>, поскольку она является локальной.</p>
+<p><img alt="Проверка области видимости переменной" src="../img/task_4_1/image-10.png" /></p>
+<h4 id="this">Методы объектов и this</h4>
+<p>Объект может содержать не только данные, но и методы для работы с ними.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warrior</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="mf">10</span><span class="p">,</span>
+
+<span class="w">  </span><span class="nx">describe</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="k">this</span><span class="p">.</span><span class="nx">name</span><span class="si">}</span><span class="sb">: уровень </span><span class="si">${</span><span class="k">this</span><span class="p">.</span><span class="nx">level</span><span class="si">}</span><span class="sb">`</span><span class="p">;</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="p">};</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warrior</span><span class="p">.</span><span class="nx">describe</span><span class="p">());</span>
+</code></pre></div>
+<p>При вызове <code>warrior.describe()</code> ключевое слово <code>this</code> указывает на объект <code>warrior</code>. Благодаря этому метод получает доступ к его свойствам <code>name</code> и <code>level</code> и формирует строку с описанием персонажа.</p>
+<p><img alt="Вызов метода объекта" src="../img/task_4_1/image-11.png" /></p>
+<p>Стрелочные функции не имеют собственного <code>this</code>. Поэтому в Vue Options API методы, которым необходимо обращаться к данным компонента через <code>this</code>, следует объявлять обычным способом.</p>
+<h3 id="6">6. Объекты и массивы</h3>
+<p>Объект объединяет связанные данные в виде свойств, а массив позволяет хранить коллекцию таких объектов. В качестве примера используется список персонажей с идентификатором, именем, расой и уровнем.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warriors</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="nx">race</span><span class="o">:</span><span class="w"> </span><span class="s2">"s"</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="mf">12</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Иван"</span><span class="p">,</span><span class="w"> </span><span class="nx">race</span><span class="o">:</span><span class="w"> </span><span class="s2">"d"</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="mf">5</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Ольга"</span><span class="p">,</span><span class="w"> </span><span class="nx">race</span><span class="o">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="mf">20</span><span class="w"> </span><span class="p">},</span>
+<span class="p">];</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warriors</span><span class="p">.</span><span class="nx">length</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warriors</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">name</span><span class="p">);</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">experienced</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warriors</span><span class="p">.</span><span class="nx">filter</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">level</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">10</span><span class="p">);</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">experienced</span><span class="p">.</span><span class="nx">map</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">name</span><span class="p">);</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">selected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warriors</span><span class="p">.</span><span class="nx">find</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">id</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">names</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">selected</span><span class="p">.</span><span class="nx">name</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warriors</span><span class="p">.</span><span class="nx">find</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">id</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="mf">99</span><span class="p">));</span>
+</code></pre></div>
+<p>Метод <code>filter()</code> выбирает персонажей с уровнем не ниже 10. Из полученного массива метод <code>map()</code> извлекает их имена — Анна и Ольга.</p>
+<p>Для поиска отдельного персонажа используется <code>find()</code>. Записи с идентификатором 2 соответствует Иван, а при поиске несуществующего идентификатора 99 метод возвращает <code>undefined</code>.</p>
+<p><img alt="Фильтрация, преобразование и поиск элементов массива" src="../img/task_4_1/image-12.png" /></p>
+<h4 id="_6">Сортировка массива</h4>
+<p>Метод <code>sort()</code> изменяет исходный массив, поэтому перед сортировкой создаётся его копия с помощью оператора spread (<code>...</code>).</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">levels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">20</span><span class="p">,</span><span class="w"> </span><span class="mf">10</span><span class="p">];</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">sorted</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[...</span><span class="nx">levels</span><span class="p">].</span><span class="nx">sort</span><span class="p">((</span><span class="nx">a</span><span class="p">,</span><span class="w"> </span><span class="nx">b</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">a</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="nx">b</span><span class="p">);</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">sorted</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">levels</span><span class="p">);</span>
+</code></pre></div>
+<p>Функция сравнения <code>(a, b) =&gt; a - b</code> задаёт сортировку чисел по возрастанию. В результате массив <code>sorted</code> содержит значения <code>[3, 10, 20]</code>, а порядок элементов исходного массива остаётся прежним.</p>
+<p><img alt="Сортировка массива без изменения исходных данных" src="../img/task_4_1/image-13.png" /></p>
+<h4 id="_7">Самостоятельное задание</h4>
+<p>В соответствии с выбранной предметной областью «Администратор гостиницы» создан массив из трёх гостиничных номеров. Каждый объект содержит идентификатор, номер комнаты, вместимость и стоимость проживания за сутки.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">rooms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">number</span><span class="o">:</span><span class="w"> </span><span class="s2">"101"</span><span class="p">,</span><span class="w"> </span><span class="nx">capacity</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">price_per_day</span><span class="o">:</span><span class="w"> </span><span class="mf">2000</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="nx">number</span><span class="o">:</span><span class="w"> </span><span class="s2">"102"</span><span class="p">,</span><span class="w"> </span><span class="nx">capacity</span><span class="o">:</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="nx">price_per_day</span><span class="o">:</span><span class="w"> </span><span class="mf">3500</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="nx">number</span><span class="o">:</span><span class="w"> </span><span class="s2">"201"</span><span class="p">,</span><span class="w"> </span><span class="nx">capacity</span><span class="o">:</span><span class="w"> </span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="nx">price_per_day</span><span class="o">:</span><span class="w"> </span><span class="mf">5000</span><span class="w"> </span><span class="p">},</span>
+<span class="p">];</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">suitableRooms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">rooms</span><span class="p">.</span><span class="nx">filter</span><span class="p">((</span><span class="nx">room</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">room</span><span class="p">.</span><span class="nx">capacity</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">roomNumbers</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">suitableRooms</span><span class="p">.</span><span class="nx">map</span><span class="p">((</span><span class="nx">room</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">room</span><span class="p">.</span><span class="nx">number</span><span class="p">);</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Подходящие номера:"</span><span class="p">,</span><span class="w"> </span><span class="nx">roomNumbers</span><span class="p">);</span>
+
+<span class="kd">function</span><span class="w"> </span><span class="nx">findRoomById</span><span class="p">(</span><span class="nx">id</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">room</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">rooms</span><span class="p">.</span><span class="nx">find</span><span class="p">((</span><span class="nx">room</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">room</span><span class="p">.</span><span class="nx">id</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nx">id</span><span class="p">);</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">room</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Найден номер:"</span><span class="p">,</span><span class="w"> </span><span class="nx">room</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Номер не найден"</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="nx">findRoomById</span><span class="p">(</span><span class="mf">2</span><span class="p">);</span>
+<span class="nx">findRoomById</span><span class="p">(</span><span class="mf">99</span><span class="p">);</span>
+</code></pre></div>
+<p>При фильтрации по вместимости от двух человек получены номера 102 и 201. Метод <code>map()</code> формирует из них массив номеров комнат.</p>
+<p>Функция <code>findRoomById()</code> выполняет поиск по идентификатору. При передаче значения 2 она выводит данные номера 102. Если запись отсутствует, в консоли отображается сообщение «Номер не найден».</p>
+<p><img alt="Работа с массивом гостиничных номеров" src="../img/task_4_1/image-14.png" /></p>
+<h3 id="7-spread">7. Деструктуризация, spread и отсутствующие данные</h3>
+<p>Деструктуризация позволяет извлекать свойства объекта или элементы массива в отдельные переменные. Оператор spread (<code>...</code>) используется для копирования данных и создания новых объектов.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warrior</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="mf">10</span><span class="w"> </span><span class="p">};</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warrior</span><span class="p">;</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">upgraded</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">...</span><span class="nx">warrior</span><span class="p">,</span><span class="w"> </span><span class="nx">level</span><span class="o">:</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="p">};</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Иван"</span><span class="p">];</span>
+<span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">firstName</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">names</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="nx">firstName</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">upgraded</span><span class="p">.</span><span class="nx">level</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">warrior</span><span class="p">.</span><span class="nx">level</span><span class="p">);</span>
+</code></pre></div>
+<p>Из объекта <code>warrior</code> извлекаются имя и уровень персонажа, а из массива <code>names</code> — первый элемент.</p>
+<p>На основе исходного объекта создаётся новый объект <code>upgraded</code>, в котором уровень увеличивается до 11. При этом значение <code>warrior.level</code> остаётся равным 10.</p>
+<p><img alt="Деструктуризация и копирование объекта" src="../img/task_4_1/image-15.png" /></p>
+<p>Оператор spread выполняет поверхностное копирование, поэтому вложенные объекты не копируются рекурсивно.</p>
+<h4 id="_8">Обработка отсутствующих данных</h4>
+<p>При работе с данными не всегда можно гарантировать наличие объекта или его свойства. Оператор <code>?.</code> позволяет безопасно обращаться к свойствам, а <code>??</code> подставляет значение по умолчанию при <code>null</code> или <code>undefined</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">selected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">undefined</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">selected</span><span class="o">?</span><span class="p">.</span><span class="nx">name</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="s2">"Воин не найден"</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">0</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="mf">1</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="mf">1</span><span class="p">);</span>
+</code></pre></div>
+<p>Поскольку переменная <code>selected</code> содержит <code>undefined</code>, в консоли отображается сообщение «Воин не найден».</p>
+<p>В отличие от оператора <code>||</code>, оператор <code>??</code> сохраняет значение <code>0</code>, так как оно не является <code>null</code> или <code>undefined</code>.</p>
+<p><img alt="Обработка отсутствующих значений" src="../img/task_4_1/image-16.png" /></p>
+<h4 id="import-export">Модули: import и export</h4>
+<p>Для разделения JavaScript-кода на отдельные модули создан файл <code>utils.js</code>, содержащий функцию описания персонажа.</p>
+<div class="highlight"><pre><span></span><code><span class="k">export</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">describeWarrior</span><span class="p">(</span><span class="nx">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="sb">`Воин: </span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">`</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Ключевое слово <code>export</code> делает функцию доступной в других модулях. В файле <code>main.js</code> она подключается через <code>import</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">describeWarrior</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"./utils.js"</span><span class="p">;</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">describeWarrior</span><span class="p">(</span><span class="s2">"Анна"</span><span class="p">));</span>
+</code></pre></div>
+<p>Для работы с модулями изменён способ подключения скрипта в <code>index.html</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">script</span> <span class="na">type</span><span class="o">=</span><span class="s">"module"</span> <span class="na">src</span><span class="o">=</span><span class="s">"./main.js"</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Браузер загружает файл <code>utils.js</code>, после чего функция вызывается из <code>main.js</code>. В консоли отображается строка «Воин: Анна».</p>
+<p><img alt="Подключение и использование JavaScript-модуля" src="../img/task_4_1/image-17.png" /></p>
+<p>После проверки восстановлено обычное подключение скрипта с атрибутом <code>defer</code> для выполнения следующих примеров.</p>
+<h3 id="8-json">8. JSON и обработка ошибок</h3>
+<p>JSON используется для обмена данными между клиентской и серверной частями приложения. В отличие от объекта JavaScript, JSON представляет данные в текстовом формате.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">warrior</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="nx">race</span><span class="o">:</span><span class="w"> </span><span class="s2">"s"</span><span class="w"> </span><span class="p">};</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">stringify</span><span class="p">(</span><span class="nx">warrior</span><span class="p">);</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">restored</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">parse</span><span class="p">(</span><span class="nx">text</span><span class="p">);</span>
+
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="nx">text</span><span class="p">);</span>
+<span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">restored</span><span class="p">.</span><span class="nx">name</span><span class="p">);</span>
+</code></pre></div>
+<p>Метод <code>JSON.stringify()</code> преобразует объект <code>warrior</code> в строку, а <code>JSON.parse()</code> восстанавливает объект из этой строки. В консоли отображаются тип <code>string</code> и значение свойства <code>name</code> — Анна.</p>
+<p><img alt="Преобразование объекта в JSON и обратно" src="../img/task_4_1/image-18.png" /></p>
+<p>В формате JSON имена свойств и строковые значения записываются в двойных кавычках. Комментарии, функции и завершающие запятые не поддерживаются.</p>
+<h4 id="_9">Обработка ошибок</h4>
+<p>При разборе некорректного JSON может возникнуть исключение. Для его обработки используется конструкция <code>try...catch...finally</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">parse</span><span class="p">(</span><span class="s2">"{broken json}"</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">value</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">error</span><span class="p">(</span><span class="s2">"Не удалось разобрать JSON:"</span><span class="p">,</span><span class="w"> </span><span class="nx">error</span><span class="p">.</span><span class="nx">message</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">finally</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"Попытка разбора завершена"</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>В метод <code>JSON.parse()</code> намеренно передаётся некорректная строка. При возникновении исключения выполнение блока <code>try</code> прерывается и управление переходит в <code>catch</code>, где выводится сообщение с описанием ошибки.</p>
+<p>После этого блок <code>finally</code> сообщает о завершении попытки разбора JSON. Он выполняется независимо от результата операции.</p>
+<p><img alt="Обработка ошибки при разборе JSON" src="../img/task_4_1/image-19.png" /></p>
+<h3 id="9-dom">9. DOM и события</h3>
+<p>DOM (Document Object Model) представляет HTML-документ в виде дерева объектов. С его помощью JavaScript может получать элементы страницы, изменять их содержимое и реагировать на действия пользователя.</p>
+<p>В файл <code>index.html</code> добавлены кнопка и пустой абзац для вывода сообщения:</p>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">button</span> <span class="na">id</span><span class="o">=</span><span class="s">"greet"</span> <span class="na">type</span><span class="o">=</span><span class="s">"button"</span><span class="p">&gt;</span>Поздороваться<span class="p">&lt;/</span><span class="nt">button</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">p</span> <span class="na">id</span><span class="o">=</span><span class="s">"message"</span> <span class="na">aria-live</span><span class="o">=</span><span class="s">"polite"</span><span class="p">&gt;&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Каждый элемент имеет собственный идентификатор, по которому к нему можно обратиться из JavaScript.</p>
+<p><img alt="Исходное состояние страницы" src="../img/task_4_1/image-20.png" /></p>
+<p>В файле <code>main.js</code> реализован обработчик нажатия кнопки:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">button</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#greet"</span><span class="p">);</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">message</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">querySelector</span><span class="p">(</span><span class="s2">"#message"</span><span class="p">);</span>
+
+<span class="nx">button</span><span class="p">.</span><span class="nx">addEventListener</span><span class="p">(</span><span class="s2">"click"</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">message</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Привет! Обработчик события работает."</span><span class="p">;</span>
+<span class="p">});</span>
+</code></pre></div>
+<p>Метод <code>querySelector()</code> находит элементы по указанным селекторам. Затем <code>addEventListener()</code> регистрирует функцию, которая вызывается при событии <code>click</code>.</p>
+<p>После нажатия кнопки содержимое абзаца <code>message</code> изменяется, и на странице появляется сообщение «Привет! Обработчик события работает.». При этом перезагрузка страницы не требуется.</p>
+<p><img alt="Отображение сообщения после нажатия кнопки" src="../img/task_4_1/image-21.png" /></p>
+<p>Для вывода сообщения используется свойство <code>textContent</code>. Оно добавляет обычный текст, не интерпретируя его как HTML-разметку.</p>
+<h3 id="10-promise-async-await">10. Асинхронная загрузка: Promise, async и await</h3>
+<p>В предыдущих примерах данные задавались непосредственно в JavaScript-коде. Теперь список персонажей хранится в отдельном файле <code>warriors.json</code> и загружается с локального HTTP-сервера.</p>
+<div class="highlight"><pre><span></span><code><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Анна"</span><span class="p">,</span><span class="w"> </span><span class="nt">"race"</span><span class="p">:</span><span class="w"> </span><span class="s2">"s"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Иван"</span><span class="p">,</span><span class="w"> </span><span class="nt">"race"</span><span class="p">:</span><span class="w"> </span><span class="s2">"d"</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ольга"</span><span class="p">,</span><span class="w"> </span><span class="nt">"race"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="w"> </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+<p>Для получения данных используется Fetch API. Поскольку HTTP-запрос выполняется асинхронно, функции объявлены с помощью <code>async</code>, а ожидание результата организовано через <code>await</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getWarriors</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">response</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">fetch</span><span class="p">(</span><span class="s2">"./warriors.json"</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">cache</span><span class="o">:</span><span class="w"> </span><span class="s2">"no-store"</span><span class="p">,</span>
+<span class="w">  </span><span class="p">});</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">response</span><span class="p">.</span><span class="nx">ok</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="ne">Error</span><span class="p">(</span><span class="sb">`HTTP </span><span class="si">${</span><span class="nx">response</span><span class="p">.</span><span class="nx">status</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">response</span><span class="p">.</span><span class="nx">json</span><span class="p">();</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nb">Array</span><span class="p">.</span><span class="nx">isArray</span><span class="p">(</span><span class="nx">data</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="ne">Error</span><span class="p">(</span><span class="s2">"В ответе ожидался массив"</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">data</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">warriors</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getWarriors</span><span class="p">();</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">table</span><span class="p">(</span><span class="nx">warriors</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">error</span><span class="p">(</span><span class="s2">"Загрузка не выполнена:"</span><span class="p">,</span><span class="w"> </span><span class="nx">error</span><span class="p">.</span><span class="nx">message</span><span class="p">);</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="nx">main</span><span class="p">();</span>
+</code></pre></div>
+<p>Функция <code>getWarriors()</code> отправляет HTTP-запрос, проверяет статус ответа и преобразует полученный JSON в данные JavaScript. Метод <code>Array.isArray()</code> дополнительно проверяет, является ли результат массивом.</p>
+<p>Функция <code>main()</code> получает этот массив и выводит его содержимое в консоль с помощью <code>console.table()</code>.</p>
+<h4 id="_10">Проверка загрузки данных</h4>
+<p>После обновления страницы в консоли отображается таблица из трёх записей.</p>
+<p><img alt="Результат асинхронной загрузки данных" src="../img/task_4_1/image-22.png" /></p>
+<p>На вкладке Network зарегистрирован GET-запрос к файлу <code>warriors.json</code>. Сервер возвращает статус HTTP 200 и содержимое JSON-файла.</p>
+<p><img alt="HTTP-запрос к файлу warriors.json" src="../img/task_4_1/image-23.png" /></p>
+<h4 id="_11">Обработка ошибок загрузки</h4>
+<p>Для проверки обработки HTTP-ошибок файл <code>warriors.json</code> временно переименован. При повторном запросе сервер возвращает статус 404, поскольку файл по указанному адресу отсутствует.</p>
+<p>Сам по себе <code>fetch()</code> не считает такой ответ исключением. Поэтому в функции предусмотрена проверка <code>response.ok</code>. При неуспешном ответе создаётся исключение, которое обрабатывается в блоке <code>catch</code>.</p>
+<p><img alt="Обработка ошибки HTTP 404" src="../img/task_4_1/image-24.png" /></p>
+<p>Отдельно проверена загрузка некорректного JSON и данных с неподходящей структурой. В первом случае ошибка возникает при выполнении <code>response.json()</code>. Во втором сервер возвращает корректный JSON-объект <code>{}</code>, но проверка <code>Array.isArray()</code> не проходит.</p>
+<p>В консоли появляется сообщение «В ответе ожидался массив».</p>
+<p><img alt="Обработка некорректной структуры данных" src="../img/task_4_1/image-25.png" /></p>
+<p>После проверки исходное содержимое файла <code>warriors.json</code> восстановлено.</p>
+<h3 id="11">11. Итоговый пример — каталог воинов</h3>
+<p>На основе предыдущих примеров реализовано небольшое веб-приложение для работы со списком персонажей. Оно загружает исходные данные из JSON-файла, отображает список, позволяет искать персонажей по имени и добавлять новые записи через форму.</p>
+<h4 id="_12">Структура приложения</h4>
+<p>Основная часть приложения состоит из трёх файлов:</p>
+<ul>
+<li><code>index.html</code> — разметка страницы, список персонажей, поле поиска и форма добавления;</li>
+<li><code>main.js</code> — загрузка данных, обработка событий, проверка введённых значений и обновление интерфейса;</li>
+<li><code>warriors.json</code> — исходный список из трёх персонажей.</li>
+</ul>
+<p>В начале работы функция <code>loadWarriors()</code> загружает JSON-файл с локального HTTP-сервера. Полученные данные сохраняются в массиве <code>warriors</code>, а функция <code>renderWarriors()</code> отображает его содержимое на странице.</p>
+<p><img alt="Исходное состояние каталога воинов" src="../img/task_4_1/image-26.png" /></p>
+<h4 id="_13">Поиск и отображение данных</h4>
+<p>Поиск выполняется с помощью метода <code>filter()</code>. Перед сравнением введённая строка и имена персонажей переводятся в нижний регистр.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">search</span><span class="p">.</span><span class="nx">value</span><span class="p">.</span><span class="nx">trim</span><span class="p">().</span><span class="nx">toLocaleLowerCase</span><span class="p">(</span><span class="s2">"ru"</span><span class="p">);</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">visible</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warriors</span><span class="p">.</span><span class="nx">filter</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span>
+<span class="w">  </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">toLocaleLowerCase</span><span class="p">(</span><span class="s2">"ru"</span><span class="p">).</span><span class="nx">includes</span><span class="p">(</span><span class="nx">query</span><span class="p">),</span>
+<span class="p">);</span>
+</code></pre></div>
+<p>Функция <code>renderWarriors()</code> очищает предыдущий список, создаёт новые HTML-элементы для найденных записей и обновляет счётчик результатов.</p>
+<p>При вводе строки «АННА» отображается только один персонаж, поскольку поиск не зависит от регистра символов.</p>
+<p><img alt="Поиск персонажа по имени" src="../img/task_4_1/image-27.png" /></p>
+<h4 id="_14">Добавление персонажа</h4>
+<p>Обработчик события <code>submit</code> отменяет стандартную отправку формы с помощью <code>event.preventDefault()</code>. После этого выполняется проверка имени и выбранной расы.</p>
+<p>Если данные корректны, новая запись добавляется в массив:</p>
+<div class="highlight"><pre><span></span><code><span class="nx">warriors</span><span class="p">.</span><span class="nx">push</span><span class="p">({</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="nx">nextId</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="nx">race</span><span class="w"> </span><span class="p">});</span>
+<span class="nx">nextId</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+
+<span class="nx">form</span><span class="p">.</span><span class="nx">reset</span><span class="p">();</span>
+<span class="nx">renderWarriors</span><span class="p">();</span>
+</code></pre></div>
+<p>Начальное значение <code>nextId</code> определяется при загрузке данных. Метод <code>reduce()</code> находит максимальный идентификатор в массиве, после чего к нему прибавляется единица.</p>
+<p>Для проверки добавлен персонаж с именем «Нам» и расой <code>developer</code>. Количество записей увеличилось с трёх до четырёх, а поля формы очистились.</p>
+<p><img alt="Добавление нового персонажа" src="../img/task_4_1/image-28.png" /></p>
+<h4 id="_15">Проверка вводимых данных</h4>
+<p>Атрибут <code>required</code> предотвращает отправку формы с незаполненными полями. Дополнительная проверка в JavaScript учитывает длину имени и допустимые значения расы.</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">name</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">name</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mf">120</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="p">[</span><span class="s2">"s"</span><span class="p">,</span><span class="w"> </span><span class="s2">"d"</span><span class="p">,</span><span class="w"> </span><span class="s2">"t"</span><span class="p">].</span><span class="nx">includes</span><span class="p">(</span><span class="nx">race</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">error</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Введите имя от 1 до 120 символов и выберите расу"</span><span class="p">;</span>
+<span class="w">  </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Метод <code>trim()</code> удаляет пробелы по краям строки, поэтому имя, состоящее только из пробелов, не принимается.</p>
+<p><img alt="Проверка некорректного ввода" src="../img/task_4_1/image-29.png" /></p>
+<p>При отображении записей используется свойство <code>textContent</code>. Введённые HTML-теги остаются обычным текстом и не изменяют разметку страницы.</p>
+<p><img alt="Отображение HTML-тегов как обычного текста" src="../img/task_4_1/image-30.png" /></p>
+<h4 id="_16">Загрузка данных и обработка ошибок</h4>
+<p>Перед загрузкой списка кнопка и поля формы блокируются. Это предотвращает добавление записей в момент обновления данных.</p>
+<p>Функция <code>loadWarriors()</code> проверяет HTTP-статус ответа и структуру полученного JSON. Метод <code>every(isWarrior)</code> позволяет убедиться, что каждый элемент массива содержит корректные поля <code>id</code>, <code>name</code> и <code>race</code>.</p>
+<p>Для проверки HTTP-ошибки файл <code>warriors.json</code> временно переименован. При повторной загрузке сервер возвращает статус 404, а на странице появляется сообщение об ошибке.</p>
+<p>При этом ранее загруженные записи остаются в списке.</p>
+<p><img alt="Обработка ошибки HTTP 404" src="../img/task_4_1/image-31.png" /></p>
+<p>Затем проверен ответ с некорректной структурой. Вместо массива сервер возвращает объект <code>{}</code>, который не проходит проверку <code>Array.isArray()</code>.</p>
+<p><img alt="Обработка некорректной структуры JSON" src="../img/task_4_1/image-32.png" /></p>
+<p>Независимо от результата загрузки блок <code>finally</code> снова делает кнопку и форму доступными.</p>
+<h4 id="http-">Проверка HTTP-запросов</h4>
+<p>На вкладке Network отображаются GET-запросы к файлу <code>warriors.json</code>. После восстановления исходных данных сервер возвращает статус HTTP 200.</p>
+<p><img alt="HTTP-запросы при работе приложения" src="../img/task_4_1/image-33.png" /></p>
+<p>Новые персонажи сохраняются только в массиве JavaScript. Приложение не отправляет POST-запросы и не изменяет содержимое JSON-файла. При повторной загрузке исходного списка локальные изменения удаляются.</p>
+<h3 id="12">12. Упражнения для самостоятельной работы</h3>
+<h4 id="121">12.1. Отображение пустого результата поиска</h4>
+<p>В функцию <code>renderWarriors()</code> добавлена проверка количества найденных записей.</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">visible</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="mf">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">item</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">document</span><span class="p">.</span><span class="nx">createElement</span><span class="p">(</span><span class="s2">"li"</span><span class="p">);</span>
+<span class="w">    </span><span class="nx">item</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Ничего не найдено"</span><span class="p">;</span>
+<span class="w">    </span><span class="nx">list</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="nx">item</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Если ни один персонаж не соответствует поисковому запросу, на странице отображается сообщение «Ничего не найдено».</p>
+<p><img alt="Пустой результат поиска" src="../img/task_4_1/image-34.png" /></p>
+<h4 id="122">12.2. Фильтрация по расе</h4>
+<p>Рядом с полем поиска добавлен выпадающий список для выбора расы. Теперь при фильтрации учитываются имя персонажа и его раса.</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">visible</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warriors</span><span class="p">.</span><span class="nx">filter</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">matchesName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">name</span>
+<span class="w">        </span><span class="p">.</span><span class="nx">toLocaleLowerCase</span><span class="p">(</span><span class="s2">"ru"</span><span class="p">)</span>
+<span class="w">        </span><span class="p">.</span><span class="nx">includes</span><span class="p">(</span><span class="nx">query</span><span class="p">);</span>
+
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">matchesRace</span><span class="w"> </span><span class="o">=</span>
+<span class="w">        </span><span class="nx">selectedRace</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">""</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">race</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nx">selectedRace</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nx">matchesName</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">matchesRace</span><span class="p">;</span>
+<span class="p">});</span>
+</code></pre></div>
+<p>Событие <code>change</code> запускает обновление списка при изменении выбранной расы. Если установлено значение «Все расы», учитывается только поисковая строка.</p>
+<p><img alt="Фильтрация персонажей по имени и расе" src="../img/task_4_1/image-35.png" /></p>
+<h4 id="123">12.3. Удаление записи</h4>
+<p>У каждого персонажа появилась кнопка «Удалить». При нажатии на неё вызывается функция <code>deleteWarrior()</code>, которая исключает запись с указанным идентификатором из массива.</p>
+<div class="highlight"><pre><span></span><code><span class="nx">warriors</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">warriors</span><span class="p">.</span><span class="nx">filter</span><span class="p">((</span><span class="nx">warrior</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">warrior</span><span class="p">.</span><span class="nx">id</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="nx">id</span><span class="p">);</span>
+</code></pre></div>
+<p>После удаления функция <code>renderWarriors()</code> обновляет список и количество записей. Содержимое исходного JSON-файла при этом не изменяется.</p>
+<p><img alt="Удаление персонажа из списка" src="../img/task_4_1/image-36.png" /></p>
+<h4 id="124">12.4. Сортировка по имени</h4>
+<p>В интерфейс добавлен выбор порядка сортировки имён: от А до Я и от Я до А.</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">sort</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">"asc"</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">visible</span><span class="p">.</span><span class="nx">sort</span><span class="p">((</span><span class="nx">a</span><span class="p">,</span><span class="w"> </span><span class="nx">b</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">a</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">localeCompare</span><span class="p">(</span><span class="nx">b</span><span class="p">.</span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="s2">"ru"</span><span class="p">));</span>
+<span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">sort</span><span class="p">.</span><span class="nx">value</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">"desc"</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">visible</span><span class="p">.</span><span class="nx">sort</span><span class="p">((</span><span class="nx">a</span><span class="p">,</span><span class="w"> </span><span class="nx">b</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">b</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">localeCompare</span><span class="p">(</span><span class="nx">a</span><span class="p">.</span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="s2">"ru"</span><span class="p">));</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Метод <code>localeCompare()</code> сравнивает имена с учётом правил русского языка. Сортировка применяется к массиву <code>visible</code>, созданному методом <code>filter()</code>, поэтому исходный порядок элементов массива <code>warriors</code> сохраняется.</p>
+<p><img alt="Сортировка персонажей по имени" src="../img/task_4_1/image-37.png" /></p>
+<h4 id="125">12.5. Добавление уровня персонажа</h4>
+<p>В JSON-файл и форму добавлено поле <code>level</code>, которое хранит уровень персонажа. Функция <code>isWarrior()</code> дополнительно проверяет это поле при загрузке данных.</p>
+<p>Перед добавлением новой записи проверяется, что введённое значение является целым неотрицательным числом.</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">rawLevel</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">""</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="nb">Number</span><span class="p">.</span><span class="nx">isSafeInteger</span><span class="p">(</span><span class="nx">level</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">level</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">error</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span>
+<span class="w">        </span><span class="s2">"Уровень должен быть целым неотрицательным числом"</span><span class="p">;</span>
+<span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Если данные корректны, уровень сохраняется вместе с именем и расой персонажа, после чего отображается в списке.</p>
+<p><img alt="Добавление персонажа с указанием уровня" src="../img/task_4_1/image-38.png" /></p>
+<p>Проверка выполняется средствами HTML и JavaScript. Пустые, отрицательные и дробные значения не допускаются.</p>
+<p><img alt="Проверка некорректного значения уровня" src="../img/task_4_1/image-39.png" /></p>
+<h4 id="126">12.6. Адаптация приложения под предметную область</h4>
+<p>В соответствии с вариантом «Администратор гостиницы» в отдельном каталоге <code>hotel_catalog</code> создано приложение для работы с гостиничными номерами.</p>
+<p>Вместо персонажей используются объекты, содержащие идентификатор, номер комнаты, вместимость и стоимость проживания за сутки. Исходные данные хранятся в файле <code>rooms.json</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"number"</span><span class="p">:</span><span class="w"> </span><span class="s2">"101"</span><span class="p">,</span><span class="w"> </span><span class="nt">"capacity"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"price_per_day"</span><span class="p">:</span><span class="w"> </span><span class="mi">2000</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"number"</span><span class="p">:</span><span class="w"> </span><span class="s2">"102"</span><span class="p">,</span><span class="w"> </span><span class="nt">"capacity"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"price_per_day"</span><span class="p">:</span><span class="w"> </span><span class="mi">3500</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="nt">"number"</span><span class="p">:</span><span class="w"> </span><span class="s2">"201"</span><span class="p">,</span><span class="w"> </span><span class="nt">"capacity"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="nt">"price_per_day"</span><span class="p">:</span><span class="w"> </span><span class="mi">5000</span><span class="w"> </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+<p>Функция <code>loadRooms()</code> загружает данные с локального HTTP-сервера, а <code>renderRooms()</code> отображает список номеров и выполняет поиск по номеру комнаты.</p>
+<p>Для добавления новой записи предусмотрена форма с тремя полями. Перед сохранением проверяются номер комнаты, вместимость и стоимость проживания. Метод <code>some()</code> позволяет определить, существует ли номер с таким же значением.</p>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">rooms</span><span class="p">.</span><span class="nx">some</span><span class="p">((</span><span class="nx">room</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">room</span><span class="p">.</span><span class="nx">number</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nx">number</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">error</span><span class="p">.</span><span class="nx">textContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Номер уже существует"</span><span class="p">;</span>
+<span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>При корректном вводе новая запись добавляется в массив <code>rooms</code>, а интерфейс обновляется без перезагрузки страницы.</p>
+<p><img alt="Каталог гостиничных номеров после добавления новой записи" src="../img/task_4_1/image-40.png" /></p>
+<p>Данные пока хранятся в локальном массиве JavaScript. Работа с REST API гостиницы будет реализована при разработке клиентской части лабораторной работы № 4.</p>
+<h3 id="13-vuejs">13. Самопроверка и переход к Vue.js</h3>
+<h4 id="1-const-let-const">1. Чем const отличается от let и почему объект в const можно изменять?</h4>
+<p>Переменной, объявленной через <code>let</code>, можно присвоить новое значение. Объявление через <code>const</code> запрещает повторное присваивание, но не запрещает изменять свойства объекта, на который ссылается переменная.</p>
+<h4 id="2_1">2. Чем === отличается от == и зачем преобразовывать ввод из формы?</h4>
+<p>Оператор <code>===</code> сравнивает значения без преобразования типов, тогда как <code>==</code> допускает неявное преобразование.</p>
+<p>Данные из полей формы обычно поступают в виде строк. Например, перед проверкой уровня персонажа введённое значение преобразуется в число с помощью <code>Number()</code>.</p>
+<h4 id="3-map-filter-find-reduce">3. Что возвращают map, filter, find и reduce?</h4>
+<ul>
+<li><code>map()</code> — новый массив преобразованных элементов.</li>
+<li><code>filter()</code> — новый массив элементов, удовлетворяющих условию.</li>
+<li><code>find()</code> — первый подходящий элемент или <code>undefined</code>.</li>
+<li><code>reduce()</code> — итоговое значение, полученное в результате последовательной обработки элементов массива.</li>
+</ul>
+<p>В каталоге персонажей метод <code>filter()</code> используется для поиска и удаления записей, а <code>reduce()</code> — для определения следующего идентификатора.</p>
+<h4 id="4-this">4. Чем функция отличается от её вызова и что происходит с this в стрелочной функции?</h4>
+<p>При передаче функции <code>renderWarriors</code> передаётся ссылка на неё, а выражение <code>renderWarriors()</code> сразу выполняет функцию.</p>
+<p>Стрелочная функция не имеет собственного <code>this</code> и использует его из окружающего контекста.</p>
+<h4 id="5-javascript-json-">5. Чем объект JavaScript отличается от JSON-строки?</h4>
+<p>Объект JavaScript хранит данные в виде свойств, к которым можно обращаться непосредственно. JSON представляет данные в текстовом формате.</p>
+<p>Метод <code>JSON.stringify()</code> преобразует объект в строку JSON, а <code>JSON.parse()</code> выполняет обратное преобразование.</p>
+<h4 id="6-fetch-api-await-responseok">6. Почему для Fetch API нужны await, проверка response.ok и обработка ошибок?</h4>
+<p>Оператор <code>await</code> позволяет дождаться результата асинхронного запроса. Проверка <code>response.ok</code> необходима, поскольку HTTP-ошибки, например 404, сами по себе не приводят к отклонению Promise, возвращаемого <code>fetch()</code>.</p>
+<p>Блок <code>try...catch</code> обрабатывает сетевые ошибки, исключения при разборе JSON и ошибки, возникшие при проверке HTTP-ответа.</p>
+<h4 id="7">7. Зачем отменять стандартную отправку формы и повторно отображать список?</h4>
+<p>Метод <code>event.preventDefault()</code> отменяет стандартную отправку формы и предотвращает переход на другую страницу.</p>
+<p>После добавления или удаления записи изменяется массив данных. Вызов функции <code>renderWarriors()</code> обновляет интерфейс в соответствии с содержимым массива.</p>
+<h4 id="8">8. Почему локальное изменение массива не создаёт запись в базе данных?</h4>
+<p>Массив JavaScript хранится в памяти браузера. Изменение его содержимого не приводит к изменению JSON-файла или базы данных.</p>
+<p>Для сохранения записи на сервере необходимо отправить соответствующий HTTP-запрос к API. Серверная часть должна обработать запрос и записать данные в базу данных.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
